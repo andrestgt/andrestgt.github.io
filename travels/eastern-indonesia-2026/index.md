@@ -1023,7 +1023,7 @@ What makes it particularly nice is that you do not have to stick to the main roa
   <img src="/photos/travelogues/bkk9.jpg" alt="Chao Phraya">
 </figure>
 
-On the way back, not far from the pier, I came across a sign for “Craft Beer and Neapolitan Pizza”, so I had to stop. <a href="/food/bangkok/restaurants/the-junction/">The Junction</a> is a great little pit stop.
+On the way back, not far from the pier, I came across a sign for “Craft Beer and Neapolitan Pizza”, so I had to stop. <a href="/food/thailand/around-bangkok/restaurants/the-junction-bang-kachao/">The Junction</a> is a great little pit stop.
 They were unfortunately out of craft beer, having had a party the night before, but their wood-fired pizzas are excellent and, at under 300 baht, very reasonably priced. Naturally, in Thailand, the right choice is the larb moo pizza, spicy and delicious.
 <div class="photo-row">
 
