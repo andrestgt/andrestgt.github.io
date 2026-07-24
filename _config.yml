@@ -6,5 +6,20 @@ kramdown:
 url: "https://andrestgt.github.io"
 plugins:
   - jekyll-sitemap
-  
 
+# Working files kept in the repo but not published to the site.
+# Anything starting with _ or . is already ignored by Jekyll, so only
+# the plainly-named scratch files need listing here.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - Reviews-master.docx
+  - reviews-without-photos.txt
+  - metadata_cache.json
+  - fix.cline.py
+  - tools/
+  # Jekyll's own defaults, repeated because setting `exclude` replaces them
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
