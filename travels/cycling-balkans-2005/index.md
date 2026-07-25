@@ -67,7 +67,7 @@ stretch of the Mediterranean.
   <em>Riviera di Trieste</em>
 </figure>
 
-We did manage to use a longer dry spell in the morning to sit outside in
+We did manage to use a long dry spell in the morning to sit outside in
 one of Trieste’s wonderful cafés and have a quick look around. Despite
 being on the Mediterranean, Trieste feels more Central European, hardly
 surprising given its history. Either way, it’s an attractive city:
@@ -95,7 +95,7 @@ the best ice cream I’ve ever eaten.
 
 Across the border the road ran through green, rolling hills, mostly
 short climbs and descents, and despite rough tarmac and plenty of
-lorries it was still rideable. Luckily the rain eventually gave up. We
+lorries it was still rideable. Luckily the rain eventually let up. We
 stayed at Motel Finida right by the road, but in lovely countryside. For
 a motel, both the rooms (€40) and the restaurant and bar were rather
 smart and tastefully done. The food was cheap and very good: spit-roast
@@ -116,7 +116,7 @@ to Rijeka, hilly and generally uphill to the Croatian border, followed
 by a long descent down to the coast.
 
 Once we reached Rijeka, the rain stopped for the first time and it was
-just about warm enough to sit in a outdoor café. The big, hectic port
+just about warm enough to sit in an outdoor café. The big, hectic port
 city isn’t much to look at overall, except for Korzo: a long, wide
 pedestrian zone with a few handsome façades and cosy outdoor cafés that
 were packed even in this miserable weather.
@@ -152,7 +152,7 @@ Crikvenica: 200 Kuna for a simple room with kitchen and bathroom.
 The first 40 kilometres to Senj were easy riding. The road stayed mostly
 right along the coast, very hilly but without truly long climbs, and
 with less traffic than yesterday. The views were fabulous all along the
-Adriatic Highway: a nearly bare island world in deep-blue sea.
+Adriatic Highway: a nearly bare archipelago in deep-blue sea.
 
 <div class="photo-row">
 
@@ -187,9 +187,9 @@ pleasant, thanks to the busy main road running right along the water.
 
 We ate tasty mussels (50 K) and a very average risotto nero (50 K) in
 friendly Konoba Stari Grad. The next 40 kilometres to Jablanac were much
-more demanding than the earlier stretch, and just as spectacular. It
-was kilometres of climbing, with spectacular views of Rab, Krk, Pag and almost
-the whole Kvarner island world.
+more demanding than the earlier stretch, and just as spectacular. It was
+kilometres of climbing, with spectacular views of Rab, Krk, Pag and
+almost the whole Kvarner archipelago.
 
 <div class="photo-row">
 
@@ -259,7 +259,7 @@ to find something decent and close to the old town for 120 K p.p.
 *Rab – Lun – Pag – Dinjista*
 
 Because the only ferry to Pag didn’t leave until noon, we had plenty of
-time in the morning for a proper look around. Rab really is beautiful, 
+time in the morning for a proper look around. Rab really is beautiful,
 architecturally and in terms of setting, and in the morning it wasn’t
 yet so frantic and crowded.
 
@@ -277,7 +277,7 @@ overpriced (octopus salad 70 K; grilled squid 80 K).
 
 The “ferry” to Pag turned out to be an overcrowded old motorboat, while
 our bikes were transported separately in a little cargo barge to Lun,
-the northern tip of Pag. Everything felt highly improvised, I almost
+the northern tip of Pag. Everything felt highly improvised; I almost
 felt like I was back in Southeast Asia. The crossing (60 K) took about
 an hour and was very pleasant; from the bow, where we sat, we had
 terrific views.
@@ -311,7 +311,7 @@ Pag Town.
 
 The island’s main town, bright and Renaissance in style, may not have
 the grandeur and beauty of some other Croatian island capitals, but it’s
-still very pretty. In a few winding lanes it even feels quite unspoilt, 
+still very pretty. In a few winding lanes it even feels quite unspoilt,
 a place that turns into a tourist hub in the short summer season, yet
 where locals still live normal lives.
 
@@ -365,22 +365,22 @@ soaked through and shivering with cold (August in Croatia!).
   <em>Ugljan Island</em>
 </figure>
 
-We took the ferry back to the mainland to Biograd (15 min, 20 K), a
+We took the ferry back to the mainland, to Biograd (15 min, 20 K), a
 pretty town in a beautiful setting… in theory… because today it didn’t
 matter in the slightest. I just wanted to get out of the rain: a decent
 room and a hot shower. An agency sorted us out quickly; we moved into a
 room in the old town, quite pleasant, with a nice (though shared)
 bathroom, for €38.
 
-Dinner at friendly and very popular Restaurant Guste around the corner
-was excellent: both the mussels (60 K/kg) and the very generous seafood
-platter (90 K).
+Dinner at the friendly and very popular Restaurant Guste around the
+corner was excellent: both the mussels (60 K/kg) and the very generous
+seafood platter (90 K).
 
 ## Day 8 – 8 Aug – 120 km
 
 *Biograd – Šibenik – Primošten – Marina – Seget Donji*
 
-With bright sunshine in the morning I naturally treated myself to a
+The morning was bright and sunny, so I naturally treated myself to a
 cappuccino on Biograd’s lovely harbour promenade before setting off,
 south on the highway towards Split. Gentle hills, easy riding and fine
 views of the Kornati islands marked the first 50 kilometres to Šibenik,
@@ -465,8 +465,8 @@ good, and in a great atmosphere.
 *Seget Donji – Kaštela – Omiš – Makarska*
 
 The first 20-odd kilometres to Split’s multi-lane bypass were flat and
-uneventful on a rather bumpy road. We left Split to one side and
-continued south along the Adriatic Highway.
+uneventful on a rather bumpy road. We skirted Split and continued south
+along the Adriatic Highway.
 
 <figure>
   <img src="photos/CyclingBalkans2005-0192.jpg" alt="Split">
@@ -486,8 +486,7 @@ motorway to Dubrovnik; in summer the highway is hopelessly overloaded.
 
 The coast here is pretty, but heavily built up. Omiš, despite some ugly
 holiday complexes and prefab blocks, is a very attractive place, with an
-old-town core at the dramatic mouth of the Cetina where the gorge
-begins.
+old town at the dramatic mouth of the Cetina where the gorge begins.
 
 <div class="photo-row">
 
@@ -524,10 +523,10 @@ the water, with small settlements scattered below along the coast.
 </div>
 
 The Makarska Riviera is, for good reason, one of Croatia’s main tourist
-areas, and Makarska itself is a single big funfair, but a uniquely
-beautiful one: set on an almost circular bay right beneath an imposing
-rock massif. A few unattractive hotel and apartment blocks spoil the
-overall picture, but the old town is gorgeous.
+areas, and Makarska itself is one big funfair, but a uniquely beautiful
+one: set on an almost circular bay right beneath an imposing rock
+massif. A few unattractive hotel and apartment blocks spoil the overall
+picture, but the old town is gorgeous.
 
 <div class="photo-row">
 
@@ -551,8 +550,8 @@ overall picture, but the old town is gorgeous.
 Given the fierce competition (there must be hundreds of cafés and
 restaurants, often very tastefully done), Makarska’s prices are
 surprisingly low. Even on the harbour promenade you pay only 6 Kuna for
-a macchiato, including at stylish, comfortable Pink Panther Café on the
-main square.
+a macchiato, including at the stylish, comfortable Pink Panther Café on
+the main square.
 
 Finding a room was, unsurprisingly, difficult, but via an agency we did
 secure accommodation, high up on the slope, but only ten minutes from
@@ -584,8 +583,8 @@ p.p., 29 K for the bike).
 
 The 25 kilometres to Bol on the island’s south side were very demanding:
 kilometres of climbing up to almost 500 metres, followed by a glorious
-eight-kilometre serpentine descent down to the sea, with fantastic views
-of Hvar opposite, the town of Bol and the famous “Golden Horn”.
+eight-kilometre winding descent down to the sea, with fantastic views of
+Hvar opposite, the town of Bol and the famous “Golden Horn”.
 
 <div class="photo-row">
 
@@ -606,7 +605,7 @@ of Hvar opposite, the town of Bol and the famous “Golden Horn”.
   <em>Brac Island - Bol</em>
 </figure>
 
-This beach, one of Croatia’s most-postcarded motifs, was a slight
+This beach, one of Croatia’s best-known postcard views, was a slight
 disappointment, though less because of the beach itself than because it
 was so overcrowded you could hardly make it out, let alone see anything
 “golden”. In the off-season, as the postcards suggest, the Golden Horn
@@ -625,11 +624,10 @@ instead. Not cheap (600 K), but the hour-long private ride was one of
 the highlights of the holiday, and worth the money.
 
 Jelsa, too, is an incredibly picturesque little harbour town in a small
-bay on the south of Hvar. With little hope of finding a free private
-room, we went straight to the nearby campsite, also overflowing.
-Luckily we still found a tiny spot for our tent behind the sanitary
-block, right above the coast. Anything that qualified as somewhere to
-sleep.
+bay in the south of Hvar. With little hope of finding a vacant private
+room, we went straight to the nearby campsite, also overflowing. Luckily
+we still found a tiny spot for our tent behind the sanitary block, right
+above the coast. Anything that qualified as somewhere to sleep.
 
 <figure>
   <img src="photos/CyclingBalkans2005-0266.jpg" alt="Hvar Island - Jelsa">
@@ -640,7 +638,7 @@ For dinner we cycled back into town and, for once, didn’t eat the usual
 grilled fare: at Taverna Arsenal we had French cuisine with an Asian
 twist. Fine frog’s legs Thai-style (48 K), a mixed fish platter (140 K),
 and leg of lamb in rosemary sauce (110 K). Not cheap, but a welcome
-change from Dalmatian standard cooking.
+change from standard Dalmatian cooking.
 
 ## Day 11 – 11 Aug – 50 km
 
@@ -722,15 +720,15 @@ In charming touristy Trogir (UNESCO World Heritage, after all) we
 drank our breakfast coffee on the beautiful palm-lined waterfront
 promenade, then rode back to Marina in very changeable weather.
 
-There we took a room already at lunchtime, or rather, Tourist
+There we took a room as early as lunchtime, or rather, Tourist
 Information found one for us, because in August it’s almost impossible
-to get a free room for just one night. We were lucky and managed to
+to get a vacant room for just one night. We were lucky and managed to
 secure a cosy apartment just outside town with wonderful sea views for
 €40.
 
 In the afternoon we cycled back into town and managed to finish dinner
-before the big thunderstorm broke. Dinner was, once again, very good, 
-in the wonderfully pretty garden of grill restaurant Konoba Hila: a
+before the big thunderstorm broke. Dinner was, once again, very good, in
+the wonderfully pretty garden of the grill restaurant Konoba Hila: a
 tasty octopus salad (50 K) to start, then fresh mussels (55 K) and a
 delicious whole grilled fish (135 K).
 
@@ -763,11 +761,11 @@ almost 600 metres above sea level.
   <em>Korcula Island</em>
 </figure>
 
-The descent down to Korčula Town was, despite the poor road, pure joy, 
-and well earned. Korčula is one of the most famous and prettiest
-Dalmatian towns, with its medieval core dramatically set on a rocky
-promontory: watchtowers, palazzi and narrow lanes packed with charming
-little konobas and cafés.
+The descent down to Korčula Town was pure joy despite the poor road, and
+well earned. Korčula is one of the most famous and prettiest Dalmatian
+towns, with its medieval core dramatically set on a rocky promontory:
+watchtowers, palazzi and narrow lanes packed with charming little
+konobas and cafés.
 
 <figure>
   <img src="photos/CyclingBalkans2005-0466.jpg" alt="Korcula Town">
@@ -806,8 +804,8 @@ peninsula. The crossing took only 20 minutes.
 </div>
 
 Orebić is a pleasant, unspectacular little town with a few beautiful
-fine-pebble beaches. Shortly after town it was kilometres of climbing
-into Pelješac’s mountainous interior, a very scenic route past
+fine-pebble beaches. Shortly after leaving town it was kilometres of
+climbing into Pelješac’s mountainous interior, a very scenic route past
 vineyards, with terrific views back to the coast and the many small
 islands between Korčula and Pelješac. Riding-wise it was demanding: back
 up to 500 metres, in full sun with little shade, tough.
@@ -831,9 +829,9 @@ up to 500 metres, in full sun with little shade, tough.
   <em>Peljesac Island</em>
 </figure>
 
-A wonderful descent into beautifully situated Trstenik compensated a little
-for the effort. From the small town a car ferry left at 14:30 for Polače
-on Mljet. I used the waiting time for a swim in the crystal-clear sea,
+A wonderful descent into beautifully situated Trstenik compensated a
+little for the effort. From the small town a car ferry left at 14:30 for
+Polače on Mljet. I used the wait for a swim in the crystal-clear sea,
 followed by a small lunch snack, a wonderful risotto nero (60 Kuna) at
 Konoba Marin.
 
@@ -844,8 +842,8 @@ Konoba Marin.
 
 Because Achim couldn’t handle the climb and preferred to ride back to
 Orebić, I took the ferry to Mljet alone. The crossing (40 Kuna p.p. + 55
-Kuna for the bike) took 75 minutes, and I only woke up as we sailed into
-the fantastically beautiful bay of Polače.
+Kuna for the bike) took 75 minutes, and I didn’t wake up until we sailed
+into the fantastically beautiful bay of Polače.
 
 Mljet is considered the natural paradise among Croatia’s islands, and
 it’s easy to see why: lush green, brilliant blue sea, nothing built up.
@@ -880,7 +878,7 @@ lakeside road is flat and car-free.
 
 Back in Polače, on the narrow main road that crosses the island from
 east to west, the route soon climbed into the utterly deserted interior.
-Very strenuous, with sometimes very poor road surface, which,
+Very strenuous, with a sometimes very poor road surface, which,
 admittedly, adds to the island’s unspoilt feel. The road doesn’t go as
 high into the mountains as on Korčula or Pelješac, but the gradients are
 often very steep.
@@ -901,8 +899,8 @@ Korčula.
 
 The crossing to Dubrovnik took just under two hours and was very scenic,
 right through the Elaphiti islands. Less enjoyable was the outrageously
-overpriced fare: the bicycle alone cost 155 Kuna and the person 57 Kuna.
-International prices, since the ferry continued to Bari.
+overpriced fare: the bicycle alone cost 155 Kuna and the passenger 57
+Kuna. International prices, since the ferry continued to Bari.
 
 At the harbour you were almost attacked by sobe touts, it seems the
 season was already winding down. We took a room a little above the port
@@ -936,8 +934,8 @@ views of the fairy-tale old town with its massive walls and red roofs.
 The Dubrovnik Riviera down to Cavtat is scenic, but heavily built up.
 Cavtat is a pretty, very Mediterranean historic resort town, with a
 café- and palm-lined harbour promenade and wonderfully scented pine
-forest. It seems to attract mostly English and Americans, and prices
-reflect that.
+forest. It seems to attract mostly English and American visitors, and
+prices reflect that.
 
 <figure>
   <img src="photos/CyclingBalkans2005-0549.jpg" alt="Cavtat">
@@ -946,10 +944,10 @@ reflect that.
 
 Back in Dubrovnik we walked around looking for a better restaurant and
 found one outside the city walls. Orhan is a beautiful place,
-idyllically set in a small rocky bay between fortress and old town, and
-the food was flawless. A cheap salad buffet (15 Kuna), tasty seafood
-risotto (55 Kuna), and equally good calamari: grilled (70 Kuna) and as a
-salad (65 Kuna).
+idyllically set in a small rocky bay between the fortress and the old
+town, and the food was flawless. A cheap salad buffet (15 Kuna), tasty
+seafood risotto (55 Kuna), and equally good calamari: grilled (70 Kuna)
+and as a salad (65 Kuna).
 
 Dubrovnik in the evening has a special atmosphere, and I can imagine
 that outside high season, without the tourist masses, an evening on
@@ -978,9 +976,9 @@ as a few weeks ago. The entire stretch between Dubrovnik and the Bosnian
 corridor ran through very deserted country, without a single larger town
 along the way.
 
-Scenically the coast is gorgeous here as well: deserted pebble bays, views
-of the Elaphiti and Pelješac. The road, as expected, was hilly
-throughout, though without huge height differences.
+Scenically the coast is gorgeous here as well: deserted pebble bays,
+views of the Elaphiti and Pelješac. The road, as expected, was hilly
+throughout, though without huge changes in elevation.
 
 <div class="photo-row">
 
@@ -1074,11 +1072,11 @@ valley enclosed by high mountains.
   <em>Neretva Valley</em>
 </figure>
 
-I reached Mostar in the early afternoon and first checked in with
-“Oscar”: very nice, modern private rooms just a stone’s throw from the
-old bridge (€15 p.p.), and right next to Café Oscar, arguably one of
-the prettiest in Europe, a huge open-air place with comfy cushions,
-shishas and excellent caipirinhas (6 KM).
+I reached Mostar in the early afternoon and first checked in at “Oscar”:
+very nice, modern private rooms just a stone’s throw from the old bridge
+(€15 p.p.), and right next to Café Oscar, arguably one of the prettiest
+in Europe, a huge open-air place with comfy cushions, shishas and
+excellent caipirinhas (6 KM).
 
 <figure>
   <img src="photos/CyclingBalkans2005-0619.jpg" alt="Mostar">
@@ -1094,8 +1092,8 @@ Mostar has barely changed since my last visit three years ago: many
 buildings, in the old town and the new, are still war-ruined shells.
 That doesn’t change the fact that Mostar is one of Europe’s most
 beautiful cities. The setting alone, in the little Neretva gorge with
-its turquoise water, is unique. The famous Old Bridge is rebuilt now,
-too.
+its turquoise water, is unique. The famous Old Bridge has been rebuilt
+now, too.
 
 <div class="photo-row">
 
@@ -1114,7 +1112,7 @@ too.
 Even just in the picturesque old town there are so many lovely konobas,
 bars and cafés that you could spend weeks here and still not try them
 all. For a tourist attraction of this calibre, though, the city was
-surprisingly quiet, it’s still August, yet many restaurants and bars
+surprisingly quiet: it’s still August, yet many restaurants and bars
 were half empty, and even on the Old Bridge there was no jostling. After
 the Croatian coastal towns, that was an unusual experience.
 
@@ -1189,13 +1187,13 @@ mountains.
 </div>
 
 We ate lunch at one of the many roadside excursion restaurants before
-Jablanica: lamb from the spit (25 KM per kilo), the regional speciality,
-plus grilled trout (8 KM) and a very tasty plate of cheese (2 KM) and
-ham (4 KM).
+Jablanica: lamb from the spit (25 KM per kilo), the regional
+speciality, plus grilled trout (8 KM) and a very tasty plate of cheese
+(2 KM) and ham (4 KM).
 
-From Jablanica to Konjic riding was sometimes a bit unpleasant. As
+From Jablanica to Konjic the riding was sometimes a bit unpleasant. As
 before, the road was only gently rolling (though trending uphill), but
-there were numerous partly unlit tunnels with poor surface.
+there were numerous partly unlit tunnels with a poor surface.
 
 <div class="photo-row">
 
@@ -1217,9 +1215,9 @@ because the road from there crosses a pass of almost 1,000 metres and
 the weather was turning threatening.
 
 But in Bosnia, even ten years after the war, some things still don’t
-really function, including one of the main rail links to the capital.
-At the utterly dilapidated, run-down station nobody seemed to know if or
-when a train would run.
+really work, including one of the main rail links to the capital. At the
+utterly dilapidated, run-down station nobody seemed to know if or when a
+train would run.
 
 In the end we worked out that the line to Sarajevo was under repair and
 the railway was running buses instead, which happily took bikes. So we
@@ -1267,8 +1265,8 @@ Ottomans, the Habsburgs and Yugoslav socialism.
 </div>
 
 Food-wise, Sarajevo still has some catching up to do compared with other
-metropolises. Yes, it has the best börek and ćevapčići in the Balkans, 
-the simple little places where you can devour these specialities are
+metropolises. Yes, it has the best börek and ćevapčići in the Balkans,
+and the simple little places where you can devour these specialities are
 institutions everywhere, but in terms of international and fusion
 cooking the city still lags a bit. Still, things are moving: at Mash Eat
 Club, outwardly inconspicuous on the first floor of a shabby socialist
@@ -1299,7 +1297,7 @@ excellence.
 
 </div>
 
-The best cappuccino cost a steep 3 KM at Caffè Vatra in prime location
+The best cappuccino cost a steep 3 KM at Caffè Vatra in a prime location
 on Ferhadija. Lovely interior; good macchiato and very cheap cakes and
 tortes at Wiener Café (Baščaršija).
 
@@ -1363,7 +1361,7 @@ for 30 KM it was fine. The food here was also quite decent and cheap.
 *Topčić Polje – Žepče – Zavidoviči – Maglaj – Doboj – Jakeš*
 
 Another day following the Bosna: up to Žepče on the M17, then through
-very rural country on a quiet side road with poor surface along the
+very rural country on a quiet side road with a poor surface along the
 right bank to Doboj.
 
 <figure>
@@ -1400,8 +1398,8 @@ bottle of Montenegrin Chardonnay, all together for 28 marks.
 *Jakeš – Modriča – Bosanska Šamac – Vinkovci – Vukovar*
 
 After about 20 kilometres along the Bosna, Bosanska Šamac, the border
-town to Croatia, appeared. It at least has a pleasant little pedestrian
-zone with lots of outdoor cafés.
+town with Croatia, appeared. It at least has a pleasant little
+pedestrian zone with lots of outdoor cafés.
 
 <figure>
   <img src="photos/CyclingBalkans2005-0741.jpg" alt="Bosanska Samac">
@@ -1446,7 +1444,7 @@ some ruins are often used as cafés.
   <em>Vukovar</em>
 </figure>
 
-Yet despite being a ruined city, life goes on here as normal: the usual
+Yet despite the ruins, life goes on here as normal: the usual
 supermarkets, boutiques and outdoor cafés, and even a nice riverside
 excursion restaurant.
 
@@ -1517,9 +1515,9 @@ renovated old town completely closed to cars.
   <em>Novi Sad</em>
 </figure>
 
-Prices are very low: in a outdoor café you pay just 60 dinars for a large
-beer. There are also some good bars tucked into side streets off the
-pedestrian zone, like Martha’s Pub, very bohemian, where in the
+Prices are very low: in an outdoor café you pay just 60 dinars for a
+large beer. There are also some good bars tucked into side streets off
+the pedestrian zone, like Martha’s Pub, very bohemian, where in the
 evening I had a cheap piña colada for 200 dinars.
 
 ## Day 24 – 6 Sep – 84 km
@@ -1538,7 +1536,7 @@ see hardly any tourists.
 After Inđija it flattened out again, but the narrow, poor road and heavy
 traffic made progress laborious. We first reached the pretty Danube
 suburb of Zemun, once an independent town, now swallowed by Belgrade.
-The main attraction is the many nice fish restaurants on the Danube
+The main attractions are the many nice fish restaurants on the Danube
 bank, but Zemun’s centre is also quite appealing.
 
 <div class="photo-row">
@@ -1588,9 +1586,9 @@ many of them on barges or stilt houses on the river.
   <em>Belgrade</em>
 </figure>
 
-We took a hotel right in the old town: Hotel Royal, less than two
+We stayed at a hotel right in the old town: Hotel Royal, less than two
 minutes’ walk from Belgrade’s main promenade and shopping street, Knez
-Mihailova. Simple but good rooms with bathroom and satellite TV, 
+Mihailova. Simple but good rooms with bathroom and satellite TV,
 excellent value for money at €33.
 
 ## Day 25 – 7 Sep – 37 km
@@ -1599,7 +1597,7 @@ excellent value for money at €33.
 
 After a well-earned “people’s breakfast” (a drink and a small
 “sandwich”) at the hotel, we explored Belgrade. We cycled some of the
-nice paths along the Danube and Sava, especially on the Danube side,
+nice paths along the Danube and Sava; especially on the Danube side,
 further south, there are many more attractive boat cafés and
 restaurants, such as the comfortable Wooloomooloo, where we had our
 morning cappuccino.
@@ -1621,7 +1619,7 @@ has been damaged in so many wars that you can’t really call it beautiful
 as a whole. That doesn’t mean there aren’t pretty corners in the centre.
 
 Knez Mihailova really is lovely, with handsome façades and dozens of
-outdoor cafés. Also very nice is the large city park with the medieval
+outdoor cafés. The large city park is also very nice, with the medieval
 citadel on the hill above the rivers, offering fine views. The old
 bohemian quarter Skadarlija is pleasant too, with cobbled lanes and many
 restaurants and cafés.
@@ -1647,13 +1645,13 @@ restaurants and cafés.
 
 In terms of bars and cafés, Belgrade lives up to its status as a
 metropolis: you’re spoilt for choice among hundreds of options, from
-cosy and rustic to big-city chic, everything exists. Culinarily,
-though, there’s still a lot of catching up to do. Apart from a few
-Italians and the usual suspects (a handful of relatively expensive
-Chinese places, French bistros, tapas bars), there are few options for
-creative or exotic meals.
+cosy and rustic to big-city chic, it’s all there. Culinarily, though,
+there’s still a lot of catching up to do. Apart from a few Italians and
+the usual suspects (a handful of relatively expensive Chinese places,
+French bistros, tapas bars), there are few options for creative or
+exotic meals.
 
-We did, however, eat Serbian food very well at Tri Šešira in Skadarlija:
+We did, however, eat Serbian food very well at Tri Šešira in Skadarlija,
 slightly more upmarket cooking: mućkalica (450 dinars), tasty Šopska
 salad (170 dinars), grilled mushrooms (330 dinars) and stuffed peppers
 (240 dinars), at fair prices.
@@ -1661,7 +1659,7 @@ salad (170 dinars), grilled mushrooms (330 dinars) and stuffed peppers
 In the evening we shared a very fine Andalusian salad with marinated
 veal at Tribeca. This extremely chic, not exactly cheap bar-café came
 closest, menu-wise, to modern fusion cuisine. The portion was
-Serbian-generous and thus at 450 dinars absolutely reasonable.
+Serbian-generous and thus absolutely reasonable at 450 dinars.
 
 Then the evening got properly fun. I popped into Central Bar, a fairly
 smart cocktail bar opposite our hotel, where apparently everyone knew
@@ -1702,7 +1700,7 @@ pedestrian zone and a respectable number of cosy outdoor cafés.
 
 </div>
 
-Finding a restaurant in the centre was oddly difficult, there didn’t
+Finding a restaurant in the centre was oddly difficult; there didn’t
 seem to be a single one. We were told you could eat well at a place near
 the stadium, and that turned out to be true. The friendly family-run
 place only had a Cyrillic menu, but we still managed to order a Šopska
@@ -1724,7 +1722,7 @@ dinars.
 </div>
 
 We then found excellent accommodation right at the border, still on the
-Serbian side. Motel “Kastel” is in an old manor house and offered very
+Serbian side. Motel “Kastel” is in an old manor house and offers very
 spacious, atmospheric rooms for a good-value 2,200 dinars with
 breakfast. Dinner and drinks were also very cheap, though of course it
 was only the usual stuff: grilled meat, naturally.
@@ -1851,9 +1849,9 @@ Tisza into the centre.
 
 Szeged is a splendid little town with many architecturally impressive
 buildings from the Austro-Hungarian era. It feels very well kept and
-tranquil, it lacks, perhaps, the slightly shabby charm of Eastern
-Europe. The outdoor cafés along the beautiful pedestrian zone are more in
-a Central European café tradition, in a kind of Viennese coffeehouse
+tranquil; it lacks, perhaps, the slightly shabby charm of Eastern
+Europe. The outdoor cafés along the beautiful pedestrian zone are more
+in a Central European café tradition, in a kind of Viennese coffeehouse
 style.
 
 <div class="photo-row">
@@ -1876,9 +1874,9 @@ next to the pedestrian zone. The very comfortable, spacious room cost
 
 Although there are plenty of nice restaurants in Szeged, we gave our
 hotel restaurant a chance, not a bad decision. The dining room had a
-very old-fashioned ambience, as if in the past the top comrades enjoyed
-their well-earned “people’s wine” here. But the food, refined Szeged
-cuisine, was very good and inexpensive.
+very old-fashioned ambience, as if in the past the top comrades had
+enjoyed their well-earned “people’s wine” here. But the food, refined
+Szeged cuisine, was very good and inexpensive.
 
 The cold starter platter (1,900 forints) included smoked salmon with
 caviar, among other things. We had a genuine feast: Szeged goulash (500
@@ -1892,8 +1890,8 @@ Szeged crêpe for dessert, plus excellent Hungarian Chardonnay.
 
 After properly fortifying ourselves at our hotel’s generous breakfast
 buffet, we left Szeged westwards on Route 55. Once again the surface
-wasn’t great, with frequent ruts, but at least the road wasn’t banned
-for bicycles, which in Hungary counts as a small miracle.
+wasn’t great, with frequent ruts, but at least the road wasn’t closed to
+bicycles, which in Hungary counts as a small miracle.
 
 <figure>
   <img src="photos/CyclingBalkans2005-0894.jpg" alt="Szeged">
@@ -1907,7 +1905,7 @@ flat, becoming only gently rolling towards the end.
 
 Once again we rode through thinly populated, not very interesting
 agricultural country. In Melykút, one of the few villages en route, we
-ate a quick lunch in simple Taverne Magellan: good and cheap.
+ate a quick lunch in the simple Taverne Magellan: good and cheap.
 
 Our destination, Baja, is a pleasant little provincial town on the
 Danube, with a small pedestrian zone, a fairly grand old-town square
@@ -1926,7 +1924,7 @@ Kaiser for 9,000 Ft.
 
 In the morning we first rode a little way towards the Serbian border,
 then turned onto a quiet side road to the Danube. After Mohács a ferry
-crossed the river.
+took us across the river.
 
 <figure>
   <img src="photos/CyclingBalkans2005-0899.jpg" alt="Mohacs Ferry">
@@ -1948,8 +1946,8 @@ however, only closed to bicycles during rush hour (Hungarians are mad!),
 so we could ride legally.
 
 Riding into Pécs was a real pain: headwind, lots of traffic and long
-detours because there seemed to be no direct road into the centre, 
-which you could see from afar, at all.
+detours because there seemed to be no direct road at all into the
+centre, which you could see from afar.
 
 The city itself made up for a lot. Set on the slopes of the region’s
 only real mountain, Pécs is without doubt one of Hungary’s finest
@@ -1990,7 +1988,7 @@ made a great piña colada (895 Ft).
 
 </div>
 
-For dinner we ate at slightly more upmarket Dom Étterem on the
+For dinner we ate at the slightly more upmarket Dom Étterem on the
 pedestrian zone. Outstanding were the venison medallions with goose
 liver and mushrooms (2,100 Ft); also good: pan-fried goose liver with
 baked apples (2,900 Ft). Fair prices given the central location and
@@ -2039,11 +2037,11 @@ timing. But Zagreb is a catastrophe for accommodation anyway: too few
 hotels, and the ones that exist are either luxurious and exorbitantly
 expensive, or bad and still overpriced.
 
-We were lucky nonetheless. The receptionist at fully booked Hotel Jadra
-organised a private room for us. It was a bit outside the centre, up on
-a hill, and at €50 too expensive, but that’s Zagreb for you.
+We were lucky nonetheless. The receptionist at the fully booked Hotel
+Jadra organised a private room for us. It was a bit outside the centre,
+up on a hill, and too expensive at €50, but that’s Zagreb for you.
 
-Otherwise the city really is beautiful. And one of Europe’s most
+Otherwise the city really is beautiful, and one of Europe’s most
 underrated cities, without the tourist crowds that descend on the
 Croatian coast or other Central European capitals like Budapest or
 Prague. Zagreb offers everything that makes a city break worthwhile.
@@ -2062,11 +2060,11 @@ Prague. Zagreb offers everything that makes a city break worthwhile.
 
 </div>
 
-With Tkalčićeva, the old-town street, Zagreb even has one of Europe’s
-finest promenading and café streets. In fact, both the quantity and, 
-especially, the quality of Zagreb’s cafés are unique and worth a visit
-in their own right. The many parks, green spaces and grand Habsburg-era
-buildings also make the city attractive.
+Tkalčićeva, the old-town street, is one of Europe’s finest promenading
+and café streets. In fact, both the quantity and, especially, the
+quality of Zagreb’s cafés are unique and worth a visit in their own
+right. The many parks, green spaces and grand Habsburg-era buildings
+also make the city attractive.
 
 <div class="photo-row">
 
@@ -2083,7 +2081,7 @@ buildings also make the city attractive.
 </div>
 
 Culinarily you’re well looked after too, even if there’s still room for
-improvement, particularly with ethnic food. We ate twice, however,
+improvement, particularly with ethnic food. Twice, however, we ate
 absolutely superbly.
 
 At lunchtime we went to Vinodol, a large and very popular Croatian grill

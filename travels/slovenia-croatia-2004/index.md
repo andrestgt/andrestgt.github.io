@@ -30,8 +30,9 @@ Unfortunately the weather was pretty awful, and it didn’t improve
 when I reached Salzburg either: grey and rainy. I still had a look
 around the old town, which would no doubt have been lovely in sunshine.
 
-Salzburg is hugely touristy, which you can only blame on Mozart, because the baroque old town is admittedly pretty and picturesque, but in Europe
-there are dozens of more beautiful cities. Salzburg is dominated by the
+Salzburg is hugely touristy, which you can only blame on Mozart, because
+the baroque old town is admittedly pretty and picturesque, but there are
+dozens of more beautiful cities in Europe. Salzburg is dominated by the
 fortress perched on a hill, with the old town spreading out on both
 sides of the river below. The part directly under the fortress is where
 the tourists congregate; the original quarter on the other side of the
@@ -58,7 +59,7 @@ in a quiet street on the shore of the Wörthersee.
 
 ## Day 2 – 3 June
 
-After the drive over the spectacular Loibl Pass I reached Slovenia.
+After driving over the spectacular Loibl Pass I reached Slovenia.
 
 <figure>
   <img src="photos/SloveniaCroatia2004-0003.jpg" alt="Loibl Pass">
@@ -84,7 +85,7 @@ mountains, and high above it a medieval castle.
 </div>
 
 On to Bohinj, a far larger and more unspoilt alpine lake, ringed by even
-higher, more impressive mountains. Then, on narrow little roads, I drove
+higher, more impressive mountains. Then I drove on narrow little roads
 through the Pokljuka ski area via Lubenice to Kranjska Gora.
 
 <div class="photo-row">
@@ -101,9 +102,8 @@ through the Pokljuka ski area via Lubenice to Kranjska Gora.
 
 </div>
 
-Against
-this glorious mountain backdrop began the breathtaking pass road down
-into the Soča Valley.
+Against this glorious mountain backdrop began the breathtaking pass road
+down into the Soča Valley.
 
 The Soča is the most turquoise river I have ever seen, a popular
 rafting area, and stunningly beautiful.
@@ -200,7 +200,7 @@ ten-minute walk from the centre.
 
 Ljubljana is one of Europe’s prettiest capitals: a cosy, Central
 European little city with a beautiful old town on both sides of the
-river, and the city’s castle enthroned high above on the hill.
+river, and the city’s castle sitting high above on the hill.
 
 <div class="photo-row">
 
@@ -217,7 +217,7 @@ river, and the city’s castle enthroned high above on the hill.
 </div>
 
 When it comes to cafés and restaurants, Ljubljana can hold its own
-against much bigger cities; in practice the entire old town and the
+against much bigger cities; in effect the entire old town and the
 riverbank are one long promenade lined with outdoor dining. Even on a
 not-very-warm early-summer evening, the atmosphere in the city is
 terrific.
@@ -234,8 +234,8 @@ I treated myself to a delicious dinner at the upmarket Pri sv.
 Florijanu, in a very pretty, quiet corner of the old town at the end of
 Gornji Trg. What was special about the place was that it offered both
 Slovenian and Moroccan specialities. So I went for a Moroccan starter
-platter, and for main course a tender chicken fillet with Mediterranean
-vegetables.
+platter, and for the main course a tender chicken fillet with
+Mediterranean vegetables.
 
 <figure>
   <img src="photos/SloveniaCroatia2004-0019.jpg" alt="Ljubljana - Pri sv. Florijanu">
@@ -246,11 +246,11 @@ Later I had a beer in the old town with an Australian from the hostel.
 
 ## Day 4 – 5 June
 
-In the morning I drove to the coast to Piran, the prettiest place on
+In the morning I drove to the coast, to Piran, the prettiest place on
 Slovenia’s short Adriatic coastline. A medieval little town and holiday
-resort on a tight, small peninsula, with a lovely piazza and a small
-harbour. Unlike the Croatian coastal towns, Piran is quite a bright,
-colourful place.
+resort on a narrow peninsula, with a lovely piazza and a small harbour.
+Unlike the Croatian coastal towns, Piran is quite a bright, colourful
+place.
 
 <div class="photo-row">
 
@@ -274,11 +274,11 @@ peninsula, where countless small medieval towns perch on hilltops.
   <em>Istria</em>
 </figure>
 
-Particularly pretty was Motovun, the truffle capital par excellence. It
+Motovun, the truffle capital par excellence, was particularly pretty. It
 was a strenuous walk all the way up to the old town, but absolutely
 worth it for the panoramic view across Istria and the town’s atmosphere,
 which has remained almost unchanged for decades; truffle restaurants
-tempted on every corner, though I resisted.
+beckoned on every corner, though I resisted.
 
 <div class="photo-row">
 
@@ -308,8 +308,8 @@ short stroll and a coffee break.
 I spent the evening in Rovinj, Istria’s highlight and, after Dubrovnik,
 arguably Croatia’s prettiest little coastal town. The old town sits
 almost like a sphere on a peninsula; stairways and narrow alleys lead
-through it, there’s a wonderful harbour promenade and superb cafés and
-restaurants, some of them perched on the rocks along the coast.
+through it, and there’s a wonderful harbour promenade and superb cafés
+and restaurants, some of them perched on the rocks along the coast.
 
 <div class="photo-row">
 
@@ -401,10 +401,12 @@ Janine. We continued over a swing bridge to the much greener island of
 Lošinj, a very popular holiday island with the twin towns of Mali and
 Veli Lošinj.
 
-Veli is the smaller of the two: a quiet, romantic old place on an idyllically beautiful little natural harbour, whose promenade lets you dine
-or drink coffee right by the water. Mali is larger and more touristy
-than Veli, but also a storybook harbour town, with more gelaterias than
-anywhere else on earth; surprisingly, there are very few restaurants.
+Veli is the smaller of the two: a quiet, romantic old place on an
+idyllically beautiful little natural harbour, and its promenade lets you
+dine or drink coffee right by the water. Mali is larger and more
+touristy than Veli, but also a storybook harbour town, with more
+gelaterias than anywhere else on earth; surprisingly, there are very few
+restaurants.
 
 We rented a pleasant private apartment in Mali for two days for €40,
 with a kitchen and terrace.
@@ -499,14 +501,15 @@ cold-cuts platter at the pretty (and only) konoba.
 
 ## Day 7 – 8 June
 
-Broken up by a coffee stop in Cres Town and a short ferry crossing, we
-drove from Lošinj to Krk Town. The main town of the island of the same
+Our drive from Lošinj to Krk Town was broken up by a coffee stop in Cres
+Town and a short ferry crossing. The main town of the island of the same
 name is a typical Croatian harbour town with a pretty little old centre
-and a few cafés on the harbour promenade. Nothing extraordinary, but well worth a longer lunch break.
+and a few cafés on the harbour promenade. Nothing extraordinary, but
+well worth a longer lunch break.
 
-Then we drove to Baska at the southern end of Krk. If the rest of the
-island is already barren and rocky, this is where it gets extreme. A
-spectacular long, crescent-shaped beach enclosed by an impressive
+Then we drove to Baska at the southern end of Krk. The rest of the
+island is already barren and rocky, but this is where it gets extreme. A
+spectacular, long, crescent-shaped beach enclosed by an impressive
 wilderness of bare rock.
 
 <div class="photo-row">
@@ -528,7 +531,7 @@ the water is simply crystal-clear.
 
 Unfortunately, even in early June the beach was hopelessly overcrowded,
 so we decided to look for another spot for a swim. We made a detour to
-the little place of Vrh, beautifully situated on a hill above the sea,
+the little village of Vrh, beautifully situated on a hill above the sea,
 and then continued to the north-west coast where, near Njivice, lots of
 tiny “private pebble coves” invited you to swim, even if the water
 quality here no longer seemed quite as good.
@@ -538,11 +541,11 @@ quality here no longer seemed quite as good.
   <em>Krk - Vrbnik</em>
 </figure>
 
-We crossed the Krk Bridge back to the mainland. Beyond Rijeka the
+We crossed the Krk Bridge back to the mainland. Beyond Rijeka, the
 Opatija Riviera begins. Stately villas line a Mediterranean landscape
 that, for Croatia, is unusually gentle. Opatija is a splendid, grand
 little place with a very mixed crowd, from British retirees to Croatia’s
-party youth; everyone enjoys life in Opatija, which is still
+partying youth; everyone enjoys life here, and the town is still
 astonishingly inexpensive.
 
 <figure>
