@@ -62,7 +62,7 @@ Budapest is always worth a trip.
 
 </div>
 
-Around 6 p.m. we left Budapest heading east on the N3, then turned off in Gyöngyös onto Route 24. It took us through idyllic countryside to an old castle ruin on a hill about 20 km before Eger, where we parked the car on a plateau with a magnificent view.
+Around 6 p.m. we left Budapest heading east on the N3, then turned off in Gyöngyös onto Route 24. It took us through idyllic countryside to an old ruined castle on a hill about 20 km before Eger, where we parked the car on a plateau with a magnificent view.
 
 
 
@@ -98,14 +98,14 @@ From there we drove via Satu Mare through the remote and very unspoilt Maramure�
   <em>Bârsana</em>
 </figure>
 
-Then on over the Prislop Pass through alpine landscapes, and along a mountain stream on whose bank we spent the night.
+Then on over the Prislop Pass through alpine landscapes, and along a mountain stream, and we spent the night on its bank.
 
 <figure>
   <img src="photos/EasternEurope2002-0009.jpg" alt="Prislop">
   <em>Prislop</em>
 </figure>
 
-The road conditions were far better than I’d expected in Romania. At least up here in the north, huge potholes are quite rare even on minor roads; the only thing that really demands concentration is the countless horse-drawn carts on the roads.
+The road conditions were far better than I’d expected in Romania. At least up here in the north, huge potholes are quite rare even on minor roads; the countless horse-drawn carts on the roads are the only thing that really demands concentration.
 
 
 
@@ -250,7 +250,7 @@ In the morning we visited Sibiu’s beautiful medieval centre and had a cappucci
   <em>Transylvania</em>
 </figure>
 
-The route between Câmpulung and Bran was also very scenic; the famous Dracula Castle of Bran was, however, a bit of a disappointment. The castle itself does look quite pretty from the outside, but it only bears the name “Dracula Castle” for tourist purposes because it’s in Transylvania, and it does not justify the, for Romania, unusual tourist circus.
+The route between Câmpulung and Bran was also very scenic; the famous Dracula Castle of Bran was, however, a bit of a disappointment. The castle itself does look quite pretty from the outside, but it only bears the name “Dracula Castle” for tourist purposes because it’s in Transylvania, and it does not justify the tourist circus, which is unusual for Romania.
 
 <figure>
   <img src="photos/EasternEurope2002-0029.jpg" alt="Bran">
@@ -262,7 +262,7 @@ The route between Câmpulung and Bran was also very scenic; the famous Dracula C
   <em>Bran Castle</em>
 </figure>
 
-More interesting was the nearby fortress ruin of Râşnov, from which you had, on one side, a magnificent view of the forests of the Carpathians. Unfortunately the view of ugly industrial buildings in the west spoilt the illusion a bit.
+More interesting was the nearby ruined fortress of Râşnov, where on one side you had a magnificent view of the forests of the Carpathians. Unfortunately the view of ugly industrial buildings in the west spoilt the illusion a bit.
 
 <div class="photo-row">
 
@@ -301,7 +301,7 @@ All the same, we initially gave Braşov a miss and visited the medieval fortifie
   <em>Prejmer</em>
 </figure>
 
-At midday we then spent many hours in Braşov in miserable weather. Its dramatic medieval old town at the foot of the Carpathians was the most beautiful thing Romania had offered so far: narrow alleyways, a splendid main square and colourful, well‑kept rows of houses. Not surprisingly, Braşov, together with Bran, was also the most touristy place in Romania up to that point.
+At midday we spent many hours in Braşov in miserable weather. Its dramatic medieval old town at the foot of the Carpathians was the most beautiful thing Romania had offered so far: narrow alleyways, a splendid main square and colourful, well‑kept rows of houses. Not surprisingly, Braşov, together with Bran, was also the most touristy place in Romania up to that point.
 
 <div class="photo-row">
 
@@ -340,7 +340,7 @@ Towards evening we drove through the lovely scenery of the Bucegi Mountains to t
 
 </div>
 
-Then we made the mistake of driving on into the dark to escape the bad weather and pulled up on a meadow somewhere in the middle of nowhere in Wallachia. Some people with guns didn’t like that at all and made it very clear that we should find somewhere else to sleep, so we spent the night on a car park by the country road.
+Then we made the mistake of driving on into the dark to escape the bad weather and pulled up on a meadow somewhere in the middle of nowhere in Wallachia. Some people with guns didn’t like that at all and made it very clear that we should find somewhere else to sleep, so we spent the night in a car park by the country road.
 
 
 
@@ -393,7 +393,7 @@ After the quiet atmosphere of central Romania it was a real culture shock, but a
 
 Mamaia – Constanţa – Bucharest
 
-We spent the morning in Constanţa, Romania’s second‑largest city. Constanţa is not really anything special, but it does have a few nice corners such as the harbour promenade and a park with Roman excavations.
+We spent the morning in Constanţa, Romania’s second‑largest city. Constanţa is not really anything special, but it does have a few nice spots such as the harbour promenade and a park with Roman excavations.
 
 <div class="photo-row">
 
@@ -409,7 +409,7 @@ We spent the morning in Constanţa, Romania’s second‑largest city. Constanţ
 
 </div>
 
-After a good snack at the Lebanese place, we drove on to Bucharest, where we arrived in the early afternoon and visited the city’s main sights. Bucharest is far better than its reputation. True, the prefabricated housing estates stretch for miles through the outer districts and the city somehow feels grey, but there are also lovely parks, interesting historic buildings, the gigantic Palace of the Republic, and an old town full of great, cheap street cafés.
+After a good snack at the Lebanese place, we drove on to Bucharest, where we arrived in the early afternoon and visited the city’s main sights. Bucharest is far better than its reputation suggests. True, the prefabricated housing estates stretch for miles through the outer districts and the city somehow feels grey, but there are also lovely parks, interesting historic buildings, the gigantic Palace of the Republic, and an old town full of great, cheap street cafés.
 
 <div class="photo-row">
 
@@ -469,7 +469,7 @@ Overall I liked the city’s atmosphere very much, at least at this time of year
 
 </div>
 
-Today we wanted, for the first time, to spend the night in a guesthouse, have a shower and get some laundry done. ‘Elvis Villa’ is fairly central, in a lovely house in a quiet residential area. Unfortunately all the beds were taken and we were meant to sleep on mattresses in the TV room. As the room was used until late at night, we preferred to sleep in the car again. The facilities were very good, though, and our laundry was washed free of charge, so we could live with the 12 euros, which a bed here would have been worth anyway.
+Today we wanted, for the first time, to spend the night in a guesthouse, have a shower and get some laundry done. ‘Elvis Villa’ is fairly central, in a lovely house in a quiet residential area. Unfortunately all the beds were taken and we were meant to sleep on mattresses in the TV room. As the room was in use until late at night, we preferred to sleep in the car again. The facilities were very good, though, and our laundry was washed free of charge, so we could live with the 12 euros, which is what a bed here would have been worth anyway.
 
 
 
@@ -477,7 +477,7 @@ Today we wanted, for the first time, to spend the night in a guesthouse, have a 
 
 Bucharest – Ruse – Veliko Tarnovo
 
-We spent the morning in Bucharest because we had to wait for our laundry; then we drove on to the border. After paying an environmental tax (10 euros) and the fee for the Danube bridge (7 euros) on the Romanian side, we entered Bulgaria, where we paid 14 euros road tax and 2 euros for whatever‑it‑was. Otherwise the border crossing went smoothly.
+We spent the morning in Bucharest because we had to wait for our laundry; then we drove on to the border. After paying an environmental tax (10 euros) and the fee for the Danube bridge (7 euros) on the Romanian side, we entered Bulgaria, where we paid 14 euros in road tax and 2 euros for whatever‑it‑was. Otherwise the border crossing went smoothly.
 
 Bulgarian roads are, surprisingly, not as good as the Romanian ones, but they’re not really bad either. We spent the evening in wonderfully situated Veliko Tarnovo, a pretty old town with lots of cafés and bars.
 
@@ -515,7 +515,7 @@ Tarnovo – Shumen – Varna
 
 In the morning we visited Tarnovo’s impressive citadel (4 leva), and from its walls had splendid views of the town and a landscape of gorges and valleys.
 
-In the afternoon we drove on to Varna, where its boulevards and parks had a wonderful summer festival atmosphere, so it hardly mattered that the city wasn’t exactly beautiful.
+In the afternoon we drove on to Varna, where the boulevards and parks had a wonderful summer festival atmosphere, so it hardly mattered that the city wasn’t exactly beautiful.
 
 <figure>
   <img src="photos/EasternEurope2002-0060.jpg" alt="Varna">
@@ -617,7 +617,7 @@ Plovdiv – Smoljan – Mugla – Trigrad Canyon – Delčev – Bansko
 
 Today was not only one of the most beautiful days in terms of scenery, but also the most adventurous day of the trip so far. On our way through the wild Rhodope Mountains we first visited Bachkovo Monastery, which wasn’t particularly impressive.
 
-In Smoljan we then turned west onto a road that our map showed as a normal country road. The route was indeed correct, but it turned out to be drivable only in a 4x4. The first obstacle was boulders on the track, which we had to clear away together. Shortly afterwards the wooden bridge over the stream had collapsed, so we had to drive through the fairly deep water, and afterwards we lived in constant fear that the next bridge might collapse as well. The whole thing felt more like an off‑road adventure, and without four‑wheel drive we would have been stuck.
+In Smoljan we then turned west onto a road that our map showed as a normal country road. The route was indeed correct, but it turned out to be drivable only in a 4x4. The first obstacles were boulders on the track, which we had to clear away together. Shortly afterwards the wooden bridge over the stream had collapsed, so we had to drive through the fairly deep water, and afterwards we lived in constant fear that the next bridge might collapse as well. The whole thing felt more like an off‑road adventure, and without four‑wheel drive we would have been stuck.
 
 <div class="photo-row">
 
@@ -649,7 +649,7 @@ At some point we reached a tarmac road again, which took us to the spectacular T
 
 </div>
 
-Our destination for today was Bansko, a pretty old village at the foot of the Pirin Mountains. In winter it’s Bulgaria’s most popular ski resort; in summer, however, it’s very relaxed and quiet. For once we spent the night in a hostel again and had a good room with a spectacular mountain view for 10 leva per person.
+Our destination today was Bansko, a pretty old village at the foot of the Pirin Mountains. In winter it’s Bulgaria’s most popular ski resort; in summer, however, it’s very relaxed and quiet. For once we spent the night in a hostel again and had a good room with a spectacular mountain view for 10 leva per person.
 
 <figure>
   <img src="photos/EasternEurope2002-0076.jpg" alt="Bansko">
@@ -676,16 +676,16 @@ From Bansko it was an hour and a half to Rila Monastery, the most impressively s
 
 </div>
 
-Our next, and for the time being last, stop in Bulgaria was Melnik, a pretty village with lots of tavernas that already had a strong Greek feel.
+Our next stop in Bulgaria, and our last for now, was Melnik, a pretty village with lots of tavernas that already had a strong Greek feel.
 
 <figure>
   <img src="photos/EasternEurope2002-0079.jpg" alt="Melnik">
   <em>Melnik</em>
 </figure>
 
-After spending almost two hours stuck in a queue on the Bulgarian side of the border in oppressive heat, things thankfully moved much faster with the well‑organised Greeks; and from the border it was only a hop to Thessaloniki, Greece’s second‑largest city, where we spent the evening and night.
+After spending almost two hours stuck in a queue on the Bulgarian side of the border in oppressive heat, things thankfully moved much faster with the well‑organised Greeks. From the border it was only a hop to Thessaloniki, Greece’s second‑largest city, where we spent the evening and night.
 
-Thessaloniki doesn’t offer all that many tourist sights, but it’s on the sea and has a fantastic selection of smart street cafés and bars along the seafront promenade, where you can have a very good time in a lovely atmosphere (once you’ve digested the initial shock at the horrendous prices: 3 euros for a small bottle of beer or a cappuccino).
+Thessaloniki doesn’t offer all that many tourist sights, but it’s on the sea and has a fantastic selection of smart street cafés and bars along the seafront promenade, where you can have a very good time in a lovely atmosphere (once you’ve got over the initial shock at the horrendous prices: 3 euros for a small bottle of beer or a cappuccino).
 
 <div class="photo-row">
 
@@ -712,7 +712,7 @@ Thessaloniki – Nea Moudania – Nikitas – Paleohori – Amfipoli – Drama �
 
 We spent today driving along the coast east of Thessaloniki. Unfortunately it was Sunday, so both the beaches and the roads were very busy. Apart from that, the coast is beautiful and the colour of the sea is simply ravishing.
 
-We picnicked and swam in a pretty spot at the beginning of the Sithonia peninsula. Right behind it, between Ormos Panagias and the picturesque fishing village of Pirgadikia, began the most impressive stretch of coastline.
+We picnicked and swam in a pretty spot at the beginning of the Sithonia peninsula. Right behind it, between Ormos Panagias and the picturesque fishing village of Pirgadikia, the most impressive stretch of coastline began.
 
 <div class="photo-row">
 
@@ -825,7 +825,7 @@ Then we had a wonderful lunch in a taverna on the beach at Potos: stuffed vine l
 
 </div>
 
-After that we drove 17 km of bone‑shaking track to Kastro, an almost abandoned old village in the mountainous interior, whose only two residents run a small taverna for tourists in 4x4s.
+After that we drove 17 km of bone‑shaking track to Kastro, an almost abandoned old village in the mountainous interior, where the only two residents run a small taverna for tourists in 4x4s.
 
 <div class="photo-row">
 
@@ -902,7 +902,7 @@ In the morning we took the boat across the Bosphorus to Üsküdar on the Asian s
 
 </div>
 
-From Üsküdar we took the boat back to the European side to Beşiktaş, where we wanted to visit Dolmabahçe Palace, but unfortunately it was closed today.
+From Üsküdar we took the boat back to Beşiktaş on the European side, where we wanted to visit Dolmabahçe Palace, but unfortunately it was closed today.
 
 <div class="photo-row">
 
@@ -963,7 +963,7 @@ First we went to Süleymaniye Mosque, which looks especially impressive from a d
 
 </div>
 
-Back through the bazaar to Topkapı Palace (15 million / 5 million lira), a slightly disappointing tourist hell. The most interesting part would probably have been the harem, but an hour in the queue and another 5 million lira wasn’t worth it to us.
+Back through the bazaar to Topkapı Palace (15 million / 5 million lira), a slightly disappointing tourist hell. The most interesting part would probably have been the harem, but an hour in the queue and another 5 million lira weren’t worth it to us.
 
 <div class="photo-row">
 
@@ -991,7 +991,7 @@ We spent the evening in Beyoğlu, the centre of Istanbul’s great nightlife. Fi
 
 Istanbul
 
-After all the sightseeing yesterday, we took our last day in Istanbul at an easy pace. We had ourselves washed and massaged in a hammam, and ate a cheap lunch in a small fast‑food place in a non‑touristy neighbourhood.
+After all the sightseeing yesterday, we took our last day in Istanbul at an easy pace. We were washed and massaged in a hammam, and ate a cheap lunch in a small fast‑food place in a non‑touristy neighbourhood.
 
 After chatting away the whole afternoon and evening in front of our guesthouse, we didn’t go to Beyoğlu again as planned; instead we rounded off the evening cosily with a water pipe and coffee at the nargileh place under Galata Bridge.
 
@@ -1019,7 +1019,7 @@ Istanbul – Edirne – Plovdiv – Koprivshtitsa – Sofia
 
 Around 4 a.m. we crossed the Turkish–Bulgarian border, which took just under an hour and cost us 25 euros (20 euros road tax, 5 euros “disinfection”).
 
-We continued to Koprivshtitsa, a historically important village with beautiful, traditional houses, cobbled lanes and museums explaining the Bulgarian resistance fighters of the 19th century. Definitely a highlight in Bulgaria, and, surprisingly, not even very touristy.
+We continued to Koprivshtitsa, a historically important village with beautiful, traditional houses, cobbled lanes and museums about the Bulgarian resistance fighters of the 19th century. Definitely a highlight in Bulgaria, and, surprisingly, not even very touristy.
 
 <div class="photo-row">
 
@@ -1082,7 +1082,7 @@ I spent the morning in Sofia getting acquainted with Bulgarian bureaucracy and v
 
 At midday we had a drink at the lovely café in front of the theatre and ate good Bulgarian food in the pleasant courtyard of Hotel Nicky.
 
-After that we drove towards Skopje. The formalities at the Bulgarian–Macedonian border went quickly and smoothly (2.50 euros for disinfection); the waiting time in the queue, however, took about an hour, so we didn’t reach Skopje until around 6 p.m.
+After that we drove towards Skopje. The formalities at the Bulgarian–Macedonian border went quickly and smoothly (2.50 euros for disinfection); the wait in the queue, however, took about an hour, so we didn’t reach Skopje until around 6 p.m.
 
 We spent the evening in cafés, both in the new town to the south and in the wonderful old town to the north of the river. This evening alone was enough to make Skopje one of the most interesting and fascinating cities of the trip so far.
 
@@ -1119,7 +1119,7 @@ We spent a few more hours in Skopje today, and I didn’t have to revise my impr
   <em>Skopje</em>
 </figure>
 
-First we went up to the fortress above the old town, behind whose walls there was a nice, well‑kept park offering great views over the city and the impressive mountains surrounding Skopje.
+First we went up to the fortress above the old town, and behind its walls there was a nice, well‑kept park offering great views over the city and the impressive mountains surrounding Skopje.
 
 <div class="photo-row">
 
@@ -1158,7 +1158,7 @@ With a heavy heart we left this magnificent city at midday and drove on good roa
   <em>Macedonia</em>
 </figure>
 
-Ohrid is not only wonderfully situated on the lake of the same name, but also a UNESCO World Heritage Site, and it’s not hard to see why. Besides pretty old churches, there is a still‑used ancient amphitheatre, a citadel high on the hill with grand views, and wandering through the city’s narrow lanes is a joy.
+Ohrid is not only wonderfully situated on the lake of the same name, but also a UNESCO World Heritage Site, and it’s not hard to see why. Besides pretty old churches, there is an ancient amphitheatre still in use, a citadel high on the hill with grand views, and wandering through the city’s narrow lanes is a joy.
 
 Ohrid is also the Macedonians’ holiday resort, and in the evening there was a real festival atmosphere along the lakeside promenade and at the countless street cafés.
 
@@ -1198,7 +1198,7 @@ It’s beyond me why so few foreign tourists visit this place.
 
 Ohrid – Sveti Naum – Ohrid – Bitola – Kozani – Grevena – Kalambaka
 
-After a refreshing morning swim in the lake, we drove along the shore, accompanied by gorgeous scenery, to Sveti Naum Monastery on the Albanian border, from whose walls there were wonderful views.
+After a refreshing morning swim in the lake, we drove along the shore, accompanied by gorgeous scenery, to Sveti Naum Monastery on the Albanian border, and from its walls there were wonderful views.
 
 <figure>
   <img src="photos/EasternEurope2002-0131.jpg" alt="Ohrid">
@@ -1247,13 +1247,13 @@ We continued through the typically beautiful, empty mountain landscape of Macedo
   <em>Bitola</em>
 </figure>
 
-The ruins of Heraclea in the industrial district are probably only interesting for amateur archaeologists.
+The ruins of Heraclea in the industrial district are probably only interesting to amateur archaeologists.
 
 From Bitola it was only a hop to the Greek border, which we crossed quickly and without problems.
 
 The area near the Macedonian border is dull and mostly industrial. From Grevena onwards, though, the scenery becomes very beautiful, and we found a glorious spot to swim in the little canyon of the turquoise‑green Venetikos.
 
-When it was already getting dark we reached Kalambaka, a touristy but pleasant town with lots of cafés and restaurants, dramatically situated below the bizarre rock formations of Meteora.
+It was already getting dark when we reached Kalambaka, a touristy but pleasant town with lots of cafés and restaurants, dramatically situated below the bizarre rock formations of Meteora.
 
 <div class="photo-row">
 
@@ -1375,7 +1375,7 @@ Kakavijë – Gjirokastër – Sarandë – Butrint – Sarandë
 
 Crossing into Albania went smoothly, though it involved a total of 45 minutes’ waiting around.
 
-As Germans, we were surprisingly given the visa for Albania free of charge.
+As Germans, we were, surprisingly, given the visa for Albania free of charge.
 
 From the border a new road led straight to Gjirokastër, a pretty historic little town below a massive fort.
 
@@ -1459,7 +1459,7 @@ From the old fort above the site you have great views over the ruins and the sea
 
 </div>
 
-Back in Sarandë we enjoyed the lively mood in the evening on the lovely seafront promenade.
+Back in Sarandë we enjoyed the lively evening mood on the lovely seafront promenade.
 
 
 
@@ -1469,7 +1469,7 @@ Sarandë – Vlorë – Durrës – Tirana
 
 The Ionian coast, also called the Flower Riviera, between Sarandë and Vlorë is beautiful, non‑touristy and in places very spectacular, with high mountains that only end at long, deserted sandy beaches.
 
-The prettiest part of the coast is shortly before the pass, where there was also a café with a wonderful panoramic terrace.
+The prettiest part of the coast is just before the pass, where there was also a café with a wonderful panoramic terrace.
 
 The character of the “national road” adds a special flair as well: it seems not to have been repaired since the Second World War and winds spectacularly through the coastal mountains.
 
@@ -1579,7 +1579,7 @@ Although it’s only 200 km from Tirana to Kukës, the drive took over six hours
 
 In places the road was in a miserable condition, but the rugged mountain landscape was often magnificent, and it was fascinating to drive through one of the most disadvantaged and poorest regions of Europe.
 
-Just two years ago the road through Albania’s mountains was extremely dangerous, but thanks to strong military and police presence that has apparently improved considerably.
+Just two years ago the road through Albania’s mountains was extremely dangerous, but thanks to a strong military and police presence that has apparently improved considerably.
 
 The only thing that’s still life‑threatening now is the road itself.
 
@@ -1599,7 +1599,7 @@ Kukës is beautifully situated, but a sterile, unfriendly little hole, with the 
 
 </div>
 
-Crossing from Albania into Kosovo went smoothly. The Albanians demanded 4 euros road tax.
+Crossing from Albania into Kosovo went smoothly. The Albanians demanded 4 euros in road tax.
 
 For Kosovo, under a UN regulation, you had to buy expensive supplementary insurance for the car (42 euros) and pay another 2.50 euros for disinfection; otherwise everything was quick.
 
@@ -1650,7 +1650,7 @@ The power supply must also have been problematic, because throughout the city yo
 
 </div>
 
-From Pejë it went steeply up into the mountains towards Montenegro, another quick, low‑bureaucracy border crossing in the middle of nowhere (1 euro for disinfection).
+From Pejë the road went steeply up into the mountains towards Montenegro, another quick, low‑bureaucracy border crossing in the middle of nowhere (1 euro for disinfection).
 
 Montenegro greeted us with grand mountain scenery and rural tranquillity.
 
@@ -1687,7 +1687,7 @@ These days the town is very laid‑back, with many green avenues, historic build
 
 Cetinje – Kotor – Dubrovnik
 
-From Cetinje we drove down a hair‑raising winding road through sublime scenery, plus even better views of the coast, to Kotor, on the impressive fjord of the same name.
+From Cetinje we drove down a hair‑raising winding road through sublime scenery, with even better views of the coast, to Kotor, on the impressive fjord of the same name.
 
 Kotor is not only spectacularly situated, but also has a well‑preserved old town completely surrounded by city walls.
 
@@ -1732,7 +1732,7 @@ The border crossing from Montenegro into Croatia was no problem at all, and Dubr
 
 When you look down from above onto the walled old town, you can hardly believe such a picture‑book city can exist, and the worst thing is: seen from the inside, and from the city walls, Dubrovnik is just as impressive.
 
-After the war, the tourist masses have long since returned; still, in some lanes away from the main drag you can walk completely alone.
+After the war, the crowds of tourists have long since returned; still, in some lanes away from the main drag you can walk completely alone.
 
 <div class="photo-row">
 
@@ -1971,13 +1971,13 @@ In the morning we had a cappuccino in Trogir, another medieval picture‑book to
 
 </div>
 
-Pirovac itself is a boring family resort, but the surroundings, Murter in particular, are stunning: little islands in deep‑blue sea as far as the eye can see, and pretty (if touristy) holiday towns.
+Pirovac itself is a boring family resort, but the surroundings, Murter in particular, are stunning: little islands in a deep‑blue sea as far as the eye can see, and pretty (if touristy) holiday towns.
 
 Toni’s family looked after us wonderfully and we got a super‑cute room for the night.
 
 In the evening we drove on to Šibenik, the biggest city in the area. Its lovely waterfront promenade and historic old town are hidden behind the prefabricated blocks and factories on the main road, so when we drove through on the way to Pirovac we thought the town was dreadful, which is completely untrue.
 
-At night we went to a huge open‑air club near Pirovac which, unfortunately, was almost empty due to the season (they shut on 24 August).
+At night we went to a huge open‑air club near Pirovac which, unfortunately, was almost empty due to the time of year (they shut on 24 August).
 
 
 
@@ -1985,9 +1985,9 @@ At night we went to a huge open‑air club near Pirovac which, unfortunately, wa
 
 Pirovac – Zadar – Plitvice – Zagreb
 
-After spending the night, properly, for the first time in ages, and consequently sleeping in outrageously late, we set off around midday towards Zagreb.
+After spending the night properly for the first time in ages, and consequently sleeping in outrageously late, we set off around midday towards Zagreb.
 
-In the afternoon we stopped at the Plitvice Lakes, but decided not to pay the 90 kuna entrance fee and only sneaked as far as the viewpoint platform, from where there was a postcard view of the canyon with its turquoise‑green pools.
+In the afternoon we stopped at the Plitvice Lakes, but decided not to pay the 90 kuna entrance fee and only sneaked as far as the viewing platform, from where there was a postcard view of the canyon with its turquoise‑green pools.
 
 The area was swarming with German tourists; in spring or autumn it must be a wonderful place.
 
@@ -2125,7 +2125,7 @@ After being woken at 6.30 a.m. by a grim park ranger who told us that sleeping i
 
 </div>
 
-There we took a short walk to the not‑all‑that‑impressive Savica Waterfall.
+There we took a short walk to the Savica Waterfall, which is not all that impressive.
 
 <figure>
   <img src="photos/EasternEurope2002-0226.jpg" alt="Savica Waterfall">
@@ -2154,7 +2154,7 @@ At midday we then took a genuinely lovely short walk through Vintgar Gorge to a 
 
 After that we drove back towards Ljubljana.
 
-On the way back we also visited the pretty little towns of Kranj and Škofja Loka, though after everything we’d already seen they couldn’t really excite us anymore.
+On the way back we also visited the pretty little towns of Kranj and Škofja Loka, though after everything we’d already seen they couldn’t really excite us any more.
 
 <div class="photo-row">
 
@@ -2185,9 +2185,9 @@ We spent the evening in Ljubljana, where we first filled ourselves up at the tas
 
 Ljubljana – Škocjan – Piran – Trieste – Portogruaro
 
-We left Ljubljana with heavy hearts towards Slovenia’s karst region, where we visited the impressive Škocjan Caves on a 90‑minute tour (5 euros).
+With heavy hearts we left Ljubljana for Slovenia’s karst region, where we visited the impressive Škocjan Caves on a 90‑minute tour (5 euros).
 
-The caves are impressive above all because inside one of the chambers there is a 90‑metre‑deep canyon through which the River Reka forces its way.
+The caves are impressive above all because inside one of the chambers there is a 90‑metre‑deep canyon, and the River Reka forces its way through it.
 
 I’d never seen anything like that before.
 
@@ -2244,7 +2244,7 @@ We spent the last hours in Slovenia in the pleasant, relaxed old town of Piran, 
 
 We ate grilled squid one last time and enjoyed the late‑season atmosphere.
 
-In the afternoon we crossed the border to Trieste, an industrial port city with a fairly attractive centre that you can wander around at ease, and the café prices here are realistic.
+In the afternoon we crossed the border to Trieste, an industrial port city with a fairly attractive centre that you can wander around at your leisure, and the café prices here are realistic.
 
 <figure>
   <img src="photos/EasternEurope2002-0241.jpg" alt="Trieste">
@@ -2282,7 +2282,7 @@ Portogruaro – Mestre – Venice – Castelfranco – Borgo
 
 Once we reached Mestre, we parked the car for free near the station and took the train to Venice.
 
-Venice is exactly the cliché you imagine, and after so many days on the move it managed to get me properly excited again.
+Venice is exactly the cliché you imagine it to be, and after so many days on the move it managed to get me properly excited again.
 
 It’s unbelievable that such a city can exist: no cars, fairy‑tale architecture, all those canals, gondolas and piazzas in such a small space.
 
@@ -2300,9 +2300,9 @@ It’s unbelievable that such a city can exist: no cars, fairy‑tale architectu
 
 </div>
 
-What I hadn’t expected was how easy it was, even in August, to escape the tourist masses in Venice.
+What I hadn’t expected was how easy it was, even in August, to escape the crowds of tourists in Venice.
 
-There are enough quiet residential neighbourhoods that are beautiful and where you can stroll almost alone.
+There are enough quiet, beautiful residential neighbourhoods where you can stroll almost alone.
 
 <div class="photo-row">
 
@@ -2318,7 +2318,7 @@ There are enough quiet residential neighbourhoods that are beautiful and where y
 
 </div>
 
-Visiting the Doge’s Palace was worthwhile, as you could see all the rooms in which so many decisions were made in the Middle Ages.
+Visiting the Doge’s Palace was worthwhile, as you could see all the rooms where so many decisions were made in the Middle Ages.
 
 <div class="photo-row">
 
@@ -2353,7 +2353,7 @@ Borgo – Bolzano – Innsbruck – Füssen – Stuttgart
 
 We took the Brenner motorway across the Alps to Innsbruck, where we stopped for lunch.
 
-The town has a fantastic setting, directly below a high chain of Alpine mountains, and the old town is rich in beautiful houses and tourists from all over the world.
+The town has a fantastic setting, directly below a high Alpine range, and the old town is full of beautiful houses and tourists from all over the world.
 
 <div class="photo-row">
 
@@ -2369,7 +2369,7 @@ The town has a fantastic setting, directly below a high chain of Alpine mountain
 
 </div>
 
-Then on over the Fern Pass through wonderful Alpine scenery to the two Bavarian fairy‑tale royal castles, Hohenschwangau and Neuschwanstein, where, because of the rainy weather, we only lingered briefly.
+Then on over the Fern Pass through wonderful Alpine scenery to the two Bavarian fairy‑tale royal castles, Hohenschwangau and Neuschwanstein, where we only lingered briefly because of the rainy weather.
 
 <figure>
   <img src="photos/EasternEurope2002-0254.jpg" alt="Hohenschwangau">

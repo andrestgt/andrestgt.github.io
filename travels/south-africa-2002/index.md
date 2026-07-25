@@ -24,7 +24,7 @@ We arrived in Jo’burg around midday, picked up our hire car and drove straight
 
 ## Day 3 – 5 September
 
-After breakfast we drove from Lydenburg over a pass to Sabie, where we visited the beautiful Bridal Veil Falls nearby. Afterwards I went for a swim in the Mac Mac Pools and we also took a look at the impressive waterfall of the same name.
+After breakfast we drove from Lydenburg over a pass to Sabie, and visited the beautiful Bridal Veil Falls nearby. Afterwards I went for a swim in the Mac Mac Pools and we also took a look at the impressive waterfall of the same name.
 
 <figure>
   <img src="photos/SouthAfrica2002-0001.jpg" alt="Mac Mac Pools">
@@ -38,14 +38,14 @@ After breakfast we drove from Lydenburg over a pass to Sabie, where we visited t
 
 After a cappuccino in the historic gold‑mining village of Pilgrim’s Rest, which is entirely protected as a heritage site, we treated ourselves to an excellent but inexpensive lunch at Notty Pine Restaurant in Graskop: good Malay‑style lamb curry and the house speciality, grilled trout (around €4 per dish).
 
-North of Graskop the scenery became even more spectacular. We first visited another impressive waterfall, Berlin Falls, and then looked out through “God’s Window” over the Lowveld lying 1,000 metres below.
+North of Graskop the scenery became even more spectacular. We first visited another impressive waterfall, Berlin Falls, and then looked out through “God’s Window” over the Lowveld, 1,000 metres below.
 
 <figure>
   <img src="photos/SouthAfrica2002-0003.jpg" alt="Berlin Falls">
   <em>Berlin Falls</em>
 </figure>
 
-Bourke’s Luck Potholes left us with mixed feelings. On the one hand, the small canyon with its bizarre rock formations is beautiful; on the other, the area has been disfigured with awful railings and bridges, put there so the inevitable coachloads of package tourists, first greeted by a kitschy dance troupe, don’t fall into the water.
+Bourke’s Luck Potholes left us with mixed feelings. On the one hand, the small canyon with its bizarre rock formations is beautiful; on the other, the area has been disfigured by awful railings and bridges, put there so the inevitable coachloads of package tourists, first greeted by a kitschy dance troupe, don’t fall into the water.
 
 <div class="photo-row">
 
@@ -74,15 +74,15 @@ After crossing the scenic Abel Erasmus Pass, we drove through the Lowveld into K
 
 We were also lucky enough to come across a herd of buffalo and two herds of elephants.
 
-We stayed in a typical rondavel at beautifully situated Olifants Camp (neatly furnished, with a braai area) for R315. From the resort terrace in the evening we could even watch a few hippos bathing.
+We stayed in a typical rondavel at the beautifully situated Olifants Camp (neatly furnished, with a braai area) for R315. In the evening, from the resort terrace, we could even watch a few hippos bathing.
 
 ## Day 5 – 7 September
 
-At 5.30am we set off on the three‑hour morning safari we’d booked the day before (R70 per person). In the open truck (and, thanks to the low season, only seven of us) we drove through the park and, right at the start, spotted lions returning from a hunt. We were also taken to a spot that was perfect for hippo‑watching and saw two crocodile heads in the distance; otherwise we’d seen more animals yesterday.
+At 5.30am we set off on the three‑hour morning safari we’d booked the day before (R70 per person). In the open truck (with only seven of us, thanks to the low season) we drove through the park and, right at the start, spotted lions returning from a hunt. We were also taken to a spot that was perfect for hippo‑watching and saw two crocodile heads in the distance; otherwise, we’d seen more animals the day before.
 
 We left Kruger via Phalaborwa Gate and drove to Tzaneen, a modern but pleasant provincial town, where we had an excellent, good‑value lunch at Villa Italia on the main road: carpaccio for R23, grilled squid (R40), and a tasty mushroom‑spinach mixture topped with mozzarella (R21).
 
-Over the misty, green Magoebaskloof Pass we reached the motorway and drove on to Warmbad, a spa town with hot springs, where we stayed at the very pretty Palmeira Guesthouse (R180 per person including breakfast). “Very pretty” applied mainly to the communal areas; the rooms themselves had plenty of character and were spacious, but a touch neglected.
+We reached the motorway over the misty, green Magoebaskloof Pass and drove on to Warmbad, a spa town with hot springs, where we stayed at the very pretty Palmeira Guesthouse (R180 per person including breakfast). “Very pretty” applied mainly to the communal areas; the rooms themselves had plenty of character and were spacious, but a touch neglected.
 
 ## Day 6 – 8 September
 
@@ -204,7 +204,7 @@ We first sorted out our accommodation. Sondzuela Backpacker’s Lodge lies in th
 
 </div>
 
-After booking a “luxury safari” (R730 per person all inclusive) in Mkhaya Reserve for the next day, we drove around Mlilwane for a bit, where there were, among other things, warthogs and zebras. Then we visited a Swazi Cultural Village (R40) in the Ezulwini Valley. The village is beautifully located on a river and near a pretty waterfall with a picnic spot, and it is still inhabited, so it isn’t too dreadful a tourist trap. After a tour with a guide in a loincloth, we watched a traditional Swazi dance which, however, was not particularly impressive.
+After booking a “luxury safari” (R730 per person all inclusive) in Mkhaya Reserve for the next day, we drove around Mlilwane for a bit, where there were warthogs and zebras, among other things. Then we visited a Swazi Cultural Village (R40) in the Ezulwini Valley. The village is beautifully located on a river and near a pretty waterfall with a picnic spot, and it is still inhabited, so it isn’t too dreadful a tourist trap. After a tour with a guide in a loincloth, we watched a traditional Swazi dance, though it was not particularly impressive.
 
 <div class="photo-row">
 
@@ -276,7 +276,7 @@ Then, sadly, it was time to say goodbye to the camp and drive towards KwaZulu‑
 
 Swaziland gave us a fine send-off: a fantastic lunch at Lubombo Lobster Restaurant in Big Bend: magnificent king prawns (R140 a dozen), tasty seafood curry and grilled calamari; seafood that cheap, cooked that well, is hard to find.
 
-Back in South Africa we drove over the spectacular Lebombo Mountains to Sodwana Bay in Maputaland. For many kilometres the road was unpaved but still quite easy to drive. In the national park we rented a large chalet, with terrace and a view over the Indian Ocean, surrounded by dense green vegetation, another wonderful little corner of the earth for R320.
+Back in South Africa we drove over the spectacular Lebombo Mountains to Sodwana Bay in Maputaland. For many kilometres the road was unpaved but still quite easy to drive on. In the national park we rented a large chalet, with a terrace and a view over the Indian Ocean, surrounded by dense green vegetation, another wonderful little corner of the earth for R320.
 
 
 
@@ -320,7 +320,7 @@ In the morning we drove to St Lucia, where we took a boat trip on the lake of th
 
 </div>
 
-The beach and lagoon at St Lucia are beautiful as well. After an excellent seafood lunch at Quarterdeck (the calamari steaks were fantastic, as was the inevitably pricey rock lobster), we drove through the lovely hilly landscape of Zululand inland to Babanango, a remote little backwater, and checked into the venerable Babanango Hotel.
+The beach and lagoon at St Lucia are beautiful as well. After an excellent seafood lunch at Quarterdeck (the calamari steaks were fantastic, as was the inevitably pricey rock lobster), we drove inland through the lovely hilly landscape of Zululand to Babanango, a remote little backwater, and checked into the venerable Babanango Hotel.
 
 <figure>
   <img src="photos/SouthAfrica2002-0031.jpg" alt="Zululand">
@@ -333,7 +333,7 @@ The hotel has definitely seen better days and the rooms were quite expensive (R3
 
 ## Day 15 – 17 September
 
-Via Dundee and Harrismith we drove to Golden Gate National Park, with its colourful sandstone formations.
+We drove via Dundee and Harrismith to Golden Gate National Park, with its colourful sandstone formations.
 
 <figure>
   <img src="photos/SouthAfrica2002-0032.jpg" alt="Golden Gate NP">
@@ -387,7 +387,7 @@ And it got even better. From Katse we drove along a gravel track to the remote t
 
 </div>
 
-Life here is still entirely traditional: people travel on foot or by pony, and the most common job seems to be a shepherd. This region is one of the least developed and most unspoilt regions I’ve ever travelled through. It felt like being transported back centuries.
+Life here is still entirely traditional: people travel on foot or by pony, and the most common job seems to be shepherding. This is one of the least developed and most unspoilt regions I’ve ever travelled through. It felt like being transported back centuries.
 
 <div class="photo-row">
 
@@ -423,14 +423,14 @@ Near Thaba Tseka there was supposed to be a guesthouse, but it no longer existed
 
 In the morning we drove to the capital, Maseru, but didn’t stay long, as there are neither sights nor any of the other big‑city amenities, inviting cafés and the like. By late morning we arrived at Malealea Lodge, wonderfully located and more or less the hub of tourism in Lesotho.
 
-While there are hardly any places to stay, let alone tourist infrastructure, in the rest of the country, even tour groups stop here, which doesn’t exactly help the atmosphere. Still, the surroundings of the lodge offer a magnificent mountain backdrop.
+While there are hardly any places to stay in the rest of the country, let alone tourist infrastructure, even tour groups stop here, which doesn’t exactly help the atmosphere. Still, the surroundings of the lodge offer a magnificent mountain backdrop.
 
 <figure>
   <img src="photos/SouthAfrica2002-0042.jpg" alt="Lesotho - Malealea">
   <em>Lesotho - Malealea</em>
 </figure>
 
-First we drove along a track to Botsoela Waterfall, a glorious spot we had all to ourselves. The “road” continued to a viewpoint from which you could survey the whole area, with its mountain chains and gorges.
+First we drove along a track to Botsoela Waterfall, a glorious spot we had all to ourselves. The “road” continued to a viewpoint from which you could survey the whole area, with its mountain ranges and gorges.
 
 Our accommodation at the lodge was fine: a simply furnished hut with bathroom cost 220 Maloti. Dinner for 60 Maloti was surprisingly good, chicken with vegetables, simple, but the flavours were spot-on.
 
@@ -440,7 +440,7 @@ Our accommodation at the lodge was fine: a simply furnished hut with bathroom co
 
 In the morning we did the by-now almost obligatory ride on Basotho ponies (90 Maloti per person). For two hours we followed the dramatic Pitseng Canyon through Lesotho’s wild mountain landscape. The ride was a real highlight, but two hours was absolutely enough for my backside and my back.
 
-Via Mohale’s Hoek and Quthing we crossed back into South Africa, and after many kilometres on dirt tracks we finally reached a proper road again. The scenery here is still interesting in places, but the drive from Aliwal North to Queenstown took us for many kilometres through utter emptiness.
+Via Mohale’s Hoek and Quthing we crossed back into South Africa, and after many kilometres on dirt tracks we finally reached a proper road again. The scenery here is still interesting in places, but the drive from Aliwal North to Queenstown took us through utter emptiness for many kilometres.
 
 In Queenstown, a fairly big town in the middle of nowhere, we stayed in very neat little rooms at Val’s GH (R145 per person). When it comes to food, your choice is steakhouse or steakhouse, but the dishes (fillet steak on a hot stone, mushroom skewers) at the absolutely packed Buffalo Springs Spur were good and good value.
 
@@ -481,7 +481,7 @@ The route through the coastal region of the Transkei was more cheerful again: lo
 
 We spent the night at Kwa Tshezi Lodge, a would-be luxury hotel, which was highly entertaining. The rooms were nice and very spacious, but far too expensive (R255 per person B&B) and somehow felt unfinished. The lounge, on the other hand, was really tasteful and luxurious, and in the evening there were free oysters and other snacks at the bar.
 
-The service was completely inept, and the head chef seemed to think he was Bocuse in person. His beautifully arranged “nouvelle cuisine” was, dessert aside, pretty generic in flavour, and the tiny portions were overpriced. In this wild, remote region, the whole scenario was an almost surreal experience.
+The service was completely inept, and the head chef seemed to think he was Bocuse himself. His beautifully arranged “nouvelle cuisine” was, dessert aside, pretty generic in flavour, and the tiny portions were overpriced. In this wild, remote region, the whole scenario was an almost surreal experience.
 
 
 
@@ -497,7 +497,7 @@ Since Durban is strongly influenced by Indian culture, we decided to go for an I
 
 ## Day 21 – 23 September
 
-Today we spent the whole day in Durban, an attractive, and above all interesting, city, because Indian, African and Western influences mix here. The markets are lively and entertaining; the centre is a combination of modern, sleek shopping arcades and old colonial buildings; and the city sits on a 6 km beachfront promenade, a seaside resort right in the middle of a big city.
+Today we spent the whole day in Durban, an attractive, and above all interesting, city, because Indian, African and Western influences mix here. The markets are lively and entertaining; the centre is a combination of modern, sleek shopping arcades and old colonial buildings; and the city has a 6 km beachfront promenade, a seaside resort right in the middle of a big city.
 
 <div class="photo-row">
 
@@ -524,7 +524,7 @@ In the evening we ate at Holiday Inn again, Durban’s gourmet hotel. The smart 
 
 ## Day 22 – 24 September
 
-After Achim started his cycling tour today, I spent a bit more time in Durban, at the Workshop, a beautiful mall in an old colonial building, and along the seafront promenade.
+Achim started his cycling tour today, so I spent a bit more time in Durban, at the Workshop, a beautiful mall in an old colonial building, and along the seafront promenade.
 
 <figure>
   <img src="photos/SouthAfrica2002-0049.jpg" alt="Durban">
@@ -533,7 +533,7 @@ After Achim started his cycling tour today, I spent a bit more time in Durban, a
 
 Then I set off myself, in my locally hired funky blue Golf, heading for the Sunshine Coast. This stretch of coast south of Durban is a very popular holiday area, but out of season it’s quite pleasant: the region is pretty, with wild sandy beaches, lots of lagoons and a tropical‑green hinterland.
 
-In the evening I had a good seafood dinner at Bell&Anchor Restaurant near Hibberdene. I stayed on the campsite in a pretty safari tent for R150.
+In the evening I had a good seafood dinner at Bell & Anchor Restaurant near Hibberdene. I stayed on the campsite in a pretty safari tent for R150.
 
 <div class="photo-row">
 
@@ -560,7 +560,7 @@ Further south along the Hibiscus Coast it’s still lovely, but more built‑up 
 
 From Port Edward the road turned inland through the Transkei. The landscape and villages here aren’t as beautiful as further south. The approach to Port St Johns, at a river mouth, was breathtaking though.
 
-Port St Johns itself is small and not particularly attractive, but the surroundings are wonderful: tropical vegetation, lagoons and beaches; Second Beach in particular is of magical beauty.
+Port St Johns itself is small and not particularly attractive, but the surroundings are wonderful: tropical vegetation, lagoons and beaches; Second Beach in particular has a magical beauty.
 
 <div class="photo-row">
 
@@ -584,7 +584,7 @@ We had a decent seafood dinner at Gecko Moon, but with lousy service.
 
 ## Day 24 – 26 September
 
-Via the interior we drove back to Umtata and then on towards Coffee Bay, though this time we stayed 8 km west of it at Hole in the Wall Resort.
+We drove back through the interior to Umtata and then on towards Coffee Bay, though this time we stayed 8 km west of it at Hole in the Wall Resort.
 
 Hole in the Wall refers to a rock arch just off the coast, one of the attractions along the Wild Coast. The resort also sits by two lovely beaches in magnificent scenery.
 
@@ -602,7 +602,7 @@ Hole in the Wall refers to a rock arch just off the coast, one of the attraction
 
 </div>
 
-The coastal road from Hole in the Wall to Coffee Bay is very difficult in a normal car, but it offers spectacular views along the coast and passes through beautiful, if poor, traditional Xhosa villages.
+The coastal road from Hole in the Wall to Coffee Bay is very difficult to drive in a normal car, but it offers spectacular views along the coast and passes through beautiful, if poor, traditional Xhosa villages.
 
 <div class="photo-row">
 
@@ -629,7 +629,7 @@ Tonight I stayed in the hotel’s backpacker section, where I had a four-bed roo
 
 On the way back to Cintsa I took a detour to Kei Mouth and Morgan Bay. Kei Mouth is a fairly developed resort at the mouth of a large river, reached via a 30 km dirt road. Morgan Bay is smaller and lies just 4 km to the west (18 km by car). Both have lovely beaches, though the vegetation here is no longer quite as tropical as further north.
 
-Cintsa  is among the most beautiful places on the coast, at least among those that are easy to reach. Apart from the glorious setting, it also offers the priceless luxury of Michaela’s restaurant, where we once again had a delicious lunch before driving on to our hotel in East London. The Windsor Courtyard had decent, if slightly small, en‑suite rooms for a reasonable R245.
+Cintsa is among the most beautiful places on the coast, at least among those that are easy to reach. Apart from the glorious setting, it also offers the priceless luxury of Michaela’s restaurant, where we once again had a delicious lunch before driving on to our hotel in East London. The Windsor Courtyard had decent, if slightly small, en‑suite rooms for a reasonable R245.
 
 
 
@@ -686,7 +686,7 @@ PE is a very pleasant, attractive big city; the only blot on the cityscape is th
 
 The coast south of PE is very appealing and surprisingly unspoilt, with rocky shorelines and sandy coves. We spent the night in Jeffreys Bay, a beach resort east of PE best known as a surfers’ mecca.
 
-Seashells Luxury Accommodation looked fairly ordinary from the outside, but it more than lived up to its name. We had a huge, superb apartment with two bedrooms, two bathrooms, a lounge with sofa suite, satellite TV, a fully equipped modern kitchen (with washing machine and tumble dryer), and a massive sea‑facing terrace with a barbecue right on the water. The value for money was equally sensational: all that luxury for R400.
+Seashells Luxury Accommodation looked fairly ordinary from the outside, but it more than lived up to its name. We had a huge, superb apartment with two bedrooms, two bathrooms, a lounge with a sofa suite, satellite TV, a fully equipped modern kitchen (with washing machine and tumble dryer), and a massive sea‑facing terrace with a barbecue right on the water. The value for money was equally sensational: all that luxury for R400.
 
 <figure>
   <img src="photos/SouthAfrica2002-0065.jpg" alt="Jeffrey's Bay">
@@ -699,9 +699,9 @@ Good seafood for dinner, and magnificent mushrooms with spinach at Breakers Rest
 
 ## Day 28 – 30 September
 
-Today we passed Storms River Canyon, the official start of South Africa’s famous (and touristy) Garden Route. Our first stop was the “Big Tree”, as the name suggests, a very big tree, marketed as a major attraction in woodland‑poor South Africa. It’s a pleasant little walk along a boardwalk through dense forest to reach it; the tree is impressive enough, but not in the same league as California’s redwoods.
+Today we passed Storms River Canyon, the official start of South Africa’s famous (and touristy) Garden Route. Our first stop was the “Big Tree”, as the name suggests, a very big tree, marketed as a major attraction in South Africa, where woodland is scarce. It’s a pleasant little walk along a boardwalk through dense forest to reach it; the tree is impressive enough, but not in the same league as California’s redwoods.
 
-A different calibre altogether is Storms River Mouth in Tsitsikamma National Park. Unfortunately it’s also a stop for coach tours, but the coastal scenery here is enchanting, and a welcome change from the dune beaches so far: steep, densely wooded cliffs; the mouth of the Storms River Canyon spanned by a suspension bridge; small sand-and-shingle bays; and grand views from the View Point, a punishing 45‑minute walk from the resort (so punishing that the package tourists don’t make it up there, which was almost better than the view itself).
+Storms River Mouth in Tsitsikamma National Park is of a different calibre altogether. Unfortunately it’s also a stop for coach tours, but the coastal scenery here is enchanting, and a welcome change from the dune beaches so far: steep, densely wooded cliffs; the mouth of the Storms River Canyon spanned by a suspension bridge; small sand-and-shingle bays; and grand views from the View Point, a punishing 45‑minute walk from the resort (so punishing that the package tourists don’t make it up there, which was almost better than the view itself).
 
 <div class="photo-row">
 
@@ -805,7 +805,7 @@ From Mossel Bay the R328 crosses the Robinson Pass (glorious views) into the Lit
   <em>Little Karoo</em>
 </figure>
 
-Around town, in fascinating semi‑desert, there are ostrich farms that also serve as tourist attractions. The town itself isn’t unattractive, with a few nice cafés and restaurants in colonial buildings, but it is very touristy.
+In the fascinating semi‑desert around town there are ostrich farms that also serve as tourist attractions. The town itself isn’t unattractive, with a few nice cafés and restaurants in colonial buildings, but it is very touristy.
 
 Dinner was ostrich, served three ways, in the lovely setting of De Fijne Kuiken. The calamari steak there was excellent too. We stayed in modest chalets at Smit Caravan Park for R240.
 
@@ -845,7 +845,7 @@ Prince Albert is a tiny desert backwater with a few pretty colonial houses in a 
 
 </div>
 
-On the way back to Oudtshoorn we took an alternative route through the dramatic Meiringspoort Canyon, where a beautiful tall waterfall with a deep, round pool would have been perfect for a swim, if it hadn’t been so cold.
+On the way back to Oudtshoorn we took an alternative route through the dramatic Meiringspoort Canyon, where a beautiful tall waterfall with a deep, round pool would have been perfect for a swim if it hadn’t been so cold.
 
 Middling lunch at the “Wiener Kaffeehaus” Secession; the chocolate‑almond cake for pudding, however, was divine.
 
@@ -869,14 +869,14 @@ Our first stop today was Montagu, a very pretty, sleepy wine town where, sadly, 
   <em>Kogmanskloof</em>
 </figure>
 
-On to McGregor, another old little wine village, and then via Worcester and Villiersdorp over the splendid Franschhoek Pass into the wonderfully situated town of the same name. Franschhoek is one of South Africa’s best‑known wine towns and, as well as its setting, is extremely attractive, with handsome architecture, cafés and a huge number of smart restaurants, both in town and on the surrounding historic estates.
+On to McGregor, another little old wine village, and then via Worcester and Villiersdorp over the splendid Franschhoek Pass into the wonderfully situated town of the same name. Franschhoek is one of South Africa’s best‑known wine towns and, as well as its setting, is extremely attractive, with handsome architecture, cafés and a huge number of smart restaurants, both in town and on the surrounding historic estates.
 
 <figure>
   <img src="photos/SouthAfrica2002-0084.jpg" alt="Franschhoek">
   <em>Franschhoek</em>
 </figure>
 
-We found a lovely chalet among the vines by a small stream: fully equipped, with fireplace and two bedrooms, for a very reasonable R250. Fresh, healthy, tasty cooking at the atmospheric Topsi & Co. The kitchen there was open to the dining room, so you could watch the food being prepared.
+We found a lovely chalet among the vines by a small stream: fully equipped, with a fireplace and two bedrooms, for a very reasonable R250. Fresh, healthy, tasty cooking at the atmospheric Topsi & Co. The kitchen there was open to the dining room, so you could watch the food being prepared.
 
 
 
@@ -911,7 +911,7 @@ In the morning we stopped in Stellenbosch for a coffee, then continued to the co
   <em>Betty's Bay</em>
 </figure>
 
-Particular highlights were the picture-perfect beach of Kogel Bay, tucked beneath a dramatic mountain wall, and the dune landscapes near Betty’s Bay.
+Particular highlights were the picture-perfect beach of Kogel Bay, tucked beneath a dramatic mountain face, and the dune landscapes near Betty’s Bay.
 
 We spent the rest of the day in Hermanus, a touristy town whose main draw is the many whales that come right in close to the shore of the bay. Needless to say, the coastal scenery around Hermanus is beautiful too.
 
@@ -937,7 +937,7 @@ Not cheap, though: R330 per person including breakfast.
 
 ## Day 35 – 7 October
 
-In the morning we drove into Cape Town on the N2, past the endless corrugated‑iron shacks of the townships. For the next seven days we didn’t want to stay in the centre but in a quiet seaside suburb, and we found an ideal spot in Melkbosstrand, a 30‑minute drive north of central Cape Town.
+In the morning we drove into Cape Town on the N2, past the endless corrugated‑iron shacks of the townships. For the next seven days we wanted to stay not in the centre but in a quiet seaside suburb, and we found an ideal spot in Melkbosstrand, a 30‑minute drive north of central Cape Town.
 
 The beach itself is nothing extraordinary, but it’s a calm holiday town, and we had an entire two‑storey house (with three bedrooms, two bathrooms and its own garden) near the beach for R700 at Atlantic Beach Resort.
 
@@ -1009,7 +1009,7 @@ It only turns truly magical (an adjective that, rightly, has become almost synon
   <em>Boulder Beach</em>
 </figure>
 
-From here the landscape is spectacular and dramatic, reaching its peak at the Cape’s tip, with the fabulous Diaz Beach tucked below a wild, beautifully vegetated cliff coast.
+From here the landscape is spectacular and dramatic, reaching its peak at the Cape’s tip, with the fabulous Diaz Beach tucked below wild, beautifully vegetated sea cliffs.
 
 <div class="photo-row">
 
@@ -1061,7 +1061,7 @@ After lunch we had another little wander around Stellenbosch before heading back
 
 ## Day 39 – 11 October
 
-Today’s plan was the botanical garden of Kirstenbosch, which sounds dull, but is a real highlight. Kirstenbosch is, quite simply, a large, colourfully planted park at the foot of Table Mountain. I can’t imagine there’s a city park anywhere on earth with a more spectacular setting than Kirstenbosch.
+Today’s plan was the botanical garden of Kirstenbosch, which sounds dull but is a real highlight. Kirstenbosch is, quite simply, a large, colourfully planted park at the foot of Table Mountain. I can’t imagine there’s a city park anywhere on earth with a more spectacular setting than Kirstenbosch.
 
 <div class="photo-row">
 
@@ -1160,11 +1160,11 @@ A superb dinner again at Blowfish in Blouberg; it’s hard to imagine fish prepa
 
 ## Day 42 – 14 October
 
-We left our generous digs in Melkbosstrand to move into the city. On the way we had the sushi master at Blowfish conjure up a few more delicious speciality creations.
+We left our spacious digs in Melkbosstrand to move into the city. On the way we had the sushi master at Blowfish conjure up a few more delicious speciality creations.
 
-Our new hotel, Cullinan between the Waterfront and the city centre, felt a little disappointing compared with the house we’d had before, but it had good rooms, typical of a first-class city hotel, and was good value at R500.
+Our new hotel, the Cullinan, between the Waterfront and the city centre, felt a little disappointing compared with the house we’d had before, but it had good rooms, typical of a first-class city hotel, and was good value at R500.
 
-Before dinner in the opulent dining room of Mount Nelson Hotel, we had a look around Gardens, an exceptionally attractive neighbourhood with plenty of cafés and restaurants on the slopes of Table Mountain.
+Before dinner in the opulent dining room of the Mount Nelson Hotel, we had a look around Gardens, an exceptionally attractive neighbourhood with plenty of cafés and restaurants on the slopes of Table Mountain.
 
 Mount Nelson is South Africa’s grand address: a magnificent colonial hotel with all the trimmings.
 
@@ -1177,7 +1177,7 @@ In the atmospheric bar there were fine cocktails (surprisingly affordable at R25
 
 ## Day 43 – 15 October
 
-We first drove down the fantastic Atlantic coast via Clifton and Camps Bay to the fishing harbour of Hout Bay. Clifton consists of four exquisite coves in a villa district.
+We first drove down the fantastic Atlantic coast via Clifton and Camps Bay to the fishing harbour of Hout Bay. Clifton consists of four exquisite coves in a neighbourhood of villas.
 
 <div class="photo-row">
 
@@ -1193,7 +1193,7 @@ We first drove down the fantastic Atlantic coast via Clifton and Camps Bay to th
 
 </div>
 
-Camps Bay has a gleaming white sand beach, a dramatic setting beneath a mountain chain (the Twelve Apostles), and chic cafés and restaurants with sea views.
+Camps Bay has a gleaming white sand beach, a dramatic setting beneath a mountain range (the Twelve Apostles), and chic cafés and restaurants with sea views.
 
 <div class="photo-row">
 
@@ -1209,7 +1209,7 @@ Camps Bay has a gleaming white sand beach, a dramatic setting beneath a mountain
 
 </div>
 
-Hout Bay is a mix of real fishing village and tourist market in a beautiful bay; it’s said to have the best seafood in South Africa, and in fact, the lobster prawns at Kingfisher were brilliant.
+Hout Bay is a mix of real fishing village and tourist market in a beautiful bay; it’s said to have the best seafood in South Africa, and in fact the lobster prawns at Kingfisher were brilliant.
 
 <div class="photo-row">
 
@@ -1257,7 +1257,7 @@ At lunchtime we went to South Africa’s oldest wine estate, on the southern slo
 
 </div>
 
-In the afternoon, in glorious weather, we took the cable car (R85) up Table Mountain. This experience once again belonged in the category “unforgettable”, and above all, “impossible to describe”.
+In the afternoon, in glorious weather, we took the cable car (R85) up Table Mountain. This experience once again fell into the category “unforgettable” and, above all, “impossible to describe”.
 
 When we came back down after sunset, the day still wasn’t over: at Saigon in Gardens we were served the best Vietnamese food outside Vietnam. Pure bliss!
 
