@@ -41,7 +41,7 @@ surrounded by untouched mountain landscapes.
 
 </div>
 
-There’s a decent number of
+There are a decent number of
 guesthouses, although electricity is only available for a few hours a
 day. I hired a (pretty good) bicycle for the day and explored the area.
 I didn’t find the waterfall that’s meant to be in the area, though.
@@ -87,7 +87,7 @@ interesting and lively.
 To keep this small tourism boom as sustainable as possible, for both
 nature and the hill communities, there’s only a limited number of treks
 once a week, with a maximum of six people, an approach I strongly approve
-of. I opted for a day trek to various Hmong and Akha villages, which was really interesting and, surprisingly, not unpleasant.
+of. I opted for a day trek to various Hmong and Akha villages, which was really interesting and, surprisingly, enjoyable.
 
 <div class="photo-row">
 
@@ -133,7 +133,7 @@ From Muang Sing it was six bumpy hours to Udomxai through empty, jagged hill ran
 The largest town north of Vientiane is a rather sleepy little backwater
 with a nice market and a laid-back atmosphere. When the red sun sets
 over the river and the temple’s golden roof above the town slowly turns
-dark, it leaves you with a wonderful feeling of peace and warmth.
+dark, you're left with a wonderful feeling of peace and warmth.
 
 <figure>
   <img src="photos/LaosThailand2002-0010.jpg" alt="Oudomxay">
@@ -160,7 +160,7 @@ Pakbeng took only five instead of seven hours.
 
 The first part wasn’t
 especially interesting scenery-wise, but the last 1–2 hours ran beside a
-gorgeous river along a pothole-ridden track.
+gorgeous river on a pothole-ridden track.
 
 ## Pakbeng
 
@@ -177,7 +177,7 @@ overlooking beautiful sandbanks and rock formations.
   floor down, and the toilet’s across the road. 100 B.
 
 The tourist slow boat from Pakbeng to Luang Prabang was full, and that
-was a stroke of luck, because instead of sitting like a sardine on tight
+was a stroke of luck, because instead of sitting like sardines on cramped
 wooden benches, I ended up on a smaller private boat with a chair, a
 cushion, and legroom, for the same price. We even stopped on the way at
 Pak Ou Cave, a beautiful cave filled with Buddha figures of all sizes,
@@ -198,8 +198,7 @@ price.
 
 </div>
 
-The scenery along the way is consistently stunning, with
-sandbanks along the Mekong, but over the seven hours it barely changed.
+The scenery along the way is consistently stunning, with sandbanks lining the Mekong, but over seven hours the scenery barely changed.
 
 <div class="photo-row">
 
@@ -288,7 +287,7 @@ offers a beautiful view over Luang Prabang and the surrounding area.
 
 You
 can stroll through streets and lanes for hours, duck into a temple here
-and there, and hope this enchanting place won’t turn even more into a hub
+and there, and hope this enchanting place won’t become even more of a hub
 for tourism and trade.
 
 <div class="photo-row">
@@ -313,10 +312,8 @@ for tourism and trade.
 I hired a motorbike (7\$) to ride the 32 km to That Kuang Si, where
 lovely cascades and pools of turquoise water beckoned. The lower part of
 the falls is very busy, since almost everyone who comes to Luang Prabang
-also visits That Kuang Si. Relatively few people climb all the way up,
-though to the top level of the falls, where a small pool is perfect for
-a swim, and you can climb a tree that hangs out over the cliff from
-which the water plunges down. An uplifting feeling!
+also visits That Kuang Si. Relatively few people, though, climb all the way to the top level of the falls, where a small pool is perfect for
+a swim, and you can climb a tree that overhangs the cliff from which the water plunges. An uplifting feeling!
 
 <div class="photo-row">
 
@@ -355,14 +352,12 @@ more spectacular than the previous legs: magnificent mountain scenery
 with occasional villages of bamboo huts, and the closer you got to Vang
 Vieng, the more often you saw beautiful limestone formations.
 Unfortunately, because of slash-and-burn farming, visibility in the dry
-season is very limited; at least from the (not full (!!)) bus, occupied
-only by tourists, you still had a good view.
+season is very limited; at least from the half-empty bus, which was occupied only by tourists, you still had a good view.
 
 ## Vang Vieng
 
 This small town on a river amid limestone formations is the traveller
-hangout in Laos. Especially in the evenings, the place is firmly in
-Farang hands; you might think this is the relaxed version of Khaosan
+hangout in Laos. Especially in the evenings, the place is firmly in the hands of Farangs; you might think this is the relaxed version of Khaosan
 Road.
 
 <div class="photo-row">
@@ -384,7 +379,7 @@ limestone cliffs that you can easily reach by bicycle (10,000 kip).
 
 I visited two of the caves (both require an entrance fee). One lies 6 km
 beyond the river and consists of a large chamber with a Buddha statue.
-Down below, in front of the cave, you can have a lovely swim in a
+At the foot of the cave, you can enjoy a lovely swim in a
 turquoise stream.
 
 <div class="photo-row">
@@ -507,9 +502,8 @@ life depends on it.
 
 </div>
 
-24 km outside (around 45 minutes by tuk-tuk) lies the Buddha Garden on
-the Mekong. The grounds contain plenty of newer but very impressive
-Buddhist and Hindu sculptures, well worth the detour.
+24 km outside the city (around 45 minutes by tuk-tuk) lies the Buddha Garden on
+the Mekong. The grounds contain very impressive Buddhist and Hindu sculptures, which are well worth the detour.
 
 <div class="photo-row">
 
@@ -535,7 +529,7 @@ Buddhist and Hindu sculptures, well worth the detour.
 ### Food
 
 - I slept modestly, but made up for it by eating all the more
-  lavishly, whenever the chance arose, because Vientiane is the only city
+  lavishly whenever the chance arose, because Vientiane is the only city
   in Laos with a broad range of restaurants and cafés.
 
 <div class="photo-row">
@@ -559,7 +553,7 @@ Buddhist and Hindu sculptures, well worth the detour.
   kip: samosas, curries and naan.
 
 - At the Japanese place Fujiwara there was nigiri sushi and maki of the
-  highest quality (at very salty, almost European prices) but when I
+  highest quality (at very steep, almost European prices) but when I
   thought of my dorm bed, I decided I had to treat myself to this
   luxury.
 
@@ -569,15 +563,14 @@ Buddhist and Hindu sculptures, well worth the detour.
 - Le Safran had (almost) authentic French desserts such as crêpes and
   chocolate soufflé.
 
-- I also ate Lao food, very well, in fact, at the simple Nang Khambang.
+- I also ate very well at the simple Nang Khambang.
   The grilled quail with sticky rice and chilli sauce was delicious, and
   the salad with raw, marinated beef was divine.
 
 ## Savannakhet
 
 Laos’s second-largest city is a very charming, quiet little place with
-crumbling French colonial buildings beneath coconut palms on the
-Mekong’s bank.
+crumbling French colonial buildings beneath coconut palms on the bank of the Mekong.
 
 <figure>
   <img src="photos/LaosThailand2002-0048.jpg" alt="Savannakhet">
@@ -613,8 +606,7 @@ original atmosphere a little.
 
 ### Accommodation
 
-- I shared, with Florent (France) and Tamara (Switzerland), a wonderful
-  large suite right by the pools above the waterfall at Saise GH for
+- I shared a wonderful large suite with Florent (France) and Tamara (Switzerland) right by the pools above the waterfall at Saise GH for
   120,000 kip.
 
 ### Food
@@ -700,8 +692,7 @@ the small number of tourists.
 
 ### Accommodation + food
 
-- There isn’t much choice in Champasak, less for food than for
-  accommodation.
+- There isn isn't much choice in Champasak — even less for food than for accommodation.
 
 - Our guesthouse, Dokchampa, had simple double rooms in a wooden
   bungalow; the washrooms were very basic but OK, especially for the
@@ -712,8 +703,7 @@ the small number of tourists.
 We actually wanted to go straight from Champasak to Si Phan Don by bus,
 but we didn’t get a connection on Don Khong, so we had to charter a boat
 to Don Det. In hindsight that was a very good decision, because there
-were six of us, which meant the boat trip wasn’t any more expensive, but
-certainly nicer, than the bus ride.
+were six of us, which meant the boat trip was no more expensive than the bus ride, but certainly nicer.
 
 ## Si Phan Don
 
@@ -741,7 +731,7 @@ simple bamboo huts to sleep in, and the water for washing comes straight
 out of the Mekong. It must have been something like this on the Thai
 islands 20 years ago.
 
-We stayed on the north coast of Don Det, where there’s a nice little
+We stayed on the north shore of Don Det, where there’s a nice little
 beach that was ideal for swimming.
 
 <div class="photo-row">
@@ -773,7 +763,7 @@ beach that was ideal for swimming.
 </div>
 
 On the second day we did a tour (25,000 kip) to the Cambodian border to
-watch the rare Irrawady dolphins, followed by a visit to Klong Phadaeng
+watch the rare Irrawaddy dolphins, followed by a visit to Klong Phadaeng
 Falls, the widest waterfall in South-East Asia, with lovely pools for
 swimming.
 
@@ -783,9 +773,7 @@ swimming.
 </figure>
 
 On the third day I explored the neighbouring island of Don Khon. In the
-village there are still a few fine French colonial villas, and you can
-even look at an ancient locomotive from colonial times, because Don Khon
-was the only place in Laos where the French laid tracks. Around 2 km
+village there are still a few fine French colonial villas, and you can even see an ancient locomotive — a remnant from when the French laid tracks here, the only place in Laos where they did so. Around 2 km
 outside the village there’s another impressive waterfall where you can
 swim.
 
@@ -826,18 +814,15 @@ swim.
 
 - Kamphong GH, like all the other places, consists of simple bamboo huts
   with a hammock. The brothers who ran the guesthouse were incredibly
-  nice and even drove us free of charge in the morning to the market in
-  Ban Nakasang, where there were the best raw spring rolls I ate in
-  Laos. The guesthouse was right on the beach; the food, however, was
+  nice and even drove us to the market in the morning free of charge, where there were the best raw spring rolls I had in Laos. The guesthouse was right on the beach; the food, however, was
   standard Lao cooking for Farangs. 15,000 kip.
 
 ## Ubon Ratchathani
 
 Although Ubon isn’t a beautiful big city, it was interesting to spend a
 few hours in a Thai city that’s completely untouristy and where hardly
-anyone speaks English. I’d actually wanted to stop here to visit the
-Angkor temple Preah Viharn on the Cambodian side of the border, but
-annoyingly the border was closed for inexplicable reasons.
+anyone speaks English. I’d originally wanted to stop here to visit the
+Angkor temple Preah Viharn on the Cambodian side of the border, but frustratingly, the border was closed for inexplicable reasons.
 
 ### Accommodation + food
 
@@ -925,7 +910,7 @@ luxurious cinemas I’ve ever seen.
 
 Accordingly, I spent my days eating
 and going to the cinema, something that, in Europe, at this level of
-quality would cost a fortune, or rather: wouldn’t even be possible.
+quality would cost a fortune, or rather, wouldn’t even be possible.
 
 ### Accommodation
 
@@ -961,8 +946,7 @@ day, and the infrastructure, especially in the north, is still very
 underdeveloped.
 
 Apart from the old royal capital Luang Prabang, there are few cultural
-sights in the country; instead, it’s all the more wonderful simply to
-enjoy the relaxed, unspoilt atmosphere and the magnificent nature.
+sights in the country; instead, which makes it all the more wonderful to simply enjoy the relaxed, unspoilt atmosphere and the magnificent nature.
 
 Travelling in Laos is very easy despite the modest infrastructure, as
 long as you’re willing to give up a bit of comfort. Laos is also a very
@@ -970,17 +954,14 @@ safe country when it comes to theft and scams, although that could
 change as tourism increases.
 
 Overall, I was surprised that some areas of Laos can already be
-described as touristy, less because of high tourist numbers, and more
-because travellers are distributed less evenly across the small Lao
-towns than in other countries.
+described as touristy, less because of high tourist numbers than because travellers are distributed less evenly across Laos's small towns than elsewhere.
 
 Laos is very cheap in every respect. Depending on the region, a simple
 but usually well-kept room costs €1–5, and even public transport costs
 no more than what locals pay, many of whom earn barely more than €20 a
 month.
 
-Lao food isn’t exactly spectacular, with the exception of Vientiane and,
-to a lesser extent, Luang Prabang. The more refined Lao
+Lao food isn’t exactly spectacular, except in Vientiane and, to a lesser extent, Luang Prabang. The more refined Lao
 cuisine, available only in those two places, resembles north-eastern Thai
 cooking and is therefore excellent. In the countryside, the selection is
 usually limited and you often have to make do with simple rice and
