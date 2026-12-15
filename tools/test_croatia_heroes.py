@@ -55,7 +55,7 @@ EXPECTED_FIGURE = [
 ]
 
 # Files this change is allowed to touch. The test module itself is included
-# because it is added by the same commit.
+# because it is added by the same branch.
 CHANGED_FILES = {
     "food/croatia/index.md",
     "food/croatia/cres/index.md",
@@ -106,34 +106,7 @@ def is_transient(path):
     )
 
 
-def changed_paths():
-    """Repo-relative paths that differ from HEAD, one entry per file.
-
-    ``-uall`` is required: without it git collapses a brand new directory
-    (e.g. ``photos/croatia/``) into a single entry and the individual photos
-    inside are invisible.
-    """
-    try:
-        proc = subprocess.run(
-            ["git", "status", "--porcelain", "-uall"],
-            cwd=str(REPO),
-            capture_output=True,
-            text=True,
-            check=True,
-        )
-    except (OSError, subprocess.CalledProcessError) as exc:  # pragma: no cover
-        pytest.skip(f"git unavailable: {exc}")
-    paths = set()
-    for line in proc.stdout.splitlines():
-        if not line.strip():
-            continue
-        path = line[3:].strip().strip('"').replace("\\", "/")
-        if not is_transient(path):
-            paths.add(path)
-    return paths
-
-
-def git(*args):
+def git(*args, check=True):
     """Run git in the repo; skip the test if git is missing."""
     try:
         proc = subprocess.run(
@@ -141,11 +114,51 @@ def git(*args):
             cwd=str(REPO),
             capture_output=True,
             text=True,
-            check=True,
+            check=check,
         )
-    except (OSError, subprocess.CalledProcessError) as exc:  # pragma: no cover
+    except OSError as exc:  # pragma: no cover
         pytest.skip(f"git unavailable: {exc}")
-    return proc.stdout
+    except subprocess.CalledProcessError:
+        if check:
+            pytest.skip(f"git command failed: git {' '.join(args)}")
+    return proc
+
+
+def base_ref():
+    """Branch this work is compared against (origin/main when available)."""
+    for candidate in ("origin/main", "main"):
+        if git("rev-parse", "--verify", "--quiet", candidate, check=False).returncode == 0:
+            return candidate
+    pytest.skip("no main branch to compare against")
+
+
+def changed_paths():
+    """Repo-relative paths that differ from the base branch, per file.
+
+    The union of two sources is required:
+
+    * ``git diff --name-only <base>..HEAD`` — what the branch actually changed.
+      ``git status`` alone is not enough, because it only reports *uncommitted*
+      work and therefore reports nothing once the work has been committed.
+    * ``git status --porcelain -uall`` — uncommitted and untracked work, so the
+      guard is still meaningful while a change is being developed. ``-uall``
+      is required because without it git collapses a brand new directory
+      (e.g. ``photos/croatia/``) into one entry and the photos inside vanish.
+    """
+    paths = set()
+
+    committed = git("diff", "--name-only", f"{base_ref()}..HEAD").stdout
+    for line in committed.splitlines():
+        if line.strip():
+            paths.add(line.strip().strip('"').replace("\\", "/"))
+
+    worktree = git("status", "--porcelain", "-uall").stdout
+    for line in worktree.splitlines():
+        if not line.strip():
+            continue
+        paths.add(line[3:].strip().strip('"').replace("\\", "/"))
+
+    return {p for p in paths if not is_transient(p)}
 
 
 # --------------------------------------------------------------------------
@@ -269,10 +282,10 @@ def test_gitattributes_still_enforces_lf():
 
 
 def test_layout_default_untouched():
-    """_layouts/default.html must be byte-identical to origin/main and HEAD."""
-    diff = git("--no-pager", "diff", "origin/main", "--", "_layouts/default.html")
-    assert diff == "", f"_layouts/default.html differs from origin/main:\n{diff}"
-    status = git("status", "--porcelain", "--", "_layouts/default.html")
+    """_layouts/default.html must be byte-identical to the base branch."""
+    diff = git("--no-pager", "diff", f"{base_ref()}..HEAD", "--", "_layouts/default.html").stdout
+    assert diff == "", f"_layouts/default.html differs from base:\n{diff}"
+    status = git("status", "--porcelain", "--", "_layouts/default.html").stdout
     assert status == "", f"_layouts/default.html has local changes:\n{status}"
 
 
