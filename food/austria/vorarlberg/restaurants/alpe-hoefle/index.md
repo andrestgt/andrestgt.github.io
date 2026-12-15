@@ -23,3 +23,4 @@ A wonderful Alpine inn with irresistible views from the terrace, less than half 
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xd0df01292516eb31)
 📍 Lecknertal 173, 6952 Hittisau, Austria
+💰 **Price level:** inexpensive

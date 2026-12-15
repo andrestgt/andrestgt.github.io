@@ -26,3 +26,4 @@ The beer from Berg Brewery is excellent, and the homemade cakes are delicious. D
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xecfec9701f761590)
 📍 Fürstenbergstraße 2, 72525 Münsingen-Bichishausen, Germany
+💰 **Price level:** moderate

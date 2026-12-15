@@ -27,4 +27,4 @@ Probably the best pretzels in Stuttgart, and therefore in the world. The queue o
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x3211d5441f1b0685)
 📍 Gablenberger Hauptstraße 77, 70186 Stuttgart, Germany
-💰 **Price level:** €1–10 · Breakfast
+💰 **Price level:** moderate · Breakfast
