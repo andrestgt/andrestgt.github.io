@@ -42,4 +42,4 @@ It's the cheapest beach bar in Nha Trang with 1€ beers or coconuts in a prime 
 ### Practical
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Blue+Sea)
 🍺 **Type:** Bar & Pub
-💰 **Price level:**inexpensive
+💰 **Price level:** inexpensive

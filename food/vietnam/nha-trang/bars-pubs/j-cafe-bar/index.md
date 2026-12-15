@@ -66,4 +66,4 @@ Friendly and competent service, reasonable prices and a fun atmosphere make this
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xe1fe59522e31e1cc)
 🍺 **Type:** Bar & Pub
-💰 **Price level:**moderate
+💰 **Price level:** moderate
