@@ -11,7 +11,7 @@ subtitle: Schwetzingen · Brewpub, German
   <figcaption>Schwetzinger Brauhaus zum Ritter, Schwetzingen</figcaption>
 </figure>
 
-Großes Brauereilokal mit Außengastronomie direkt beim Schwetzinger Schloss. In solch privilegierter Lage sind natürlich keine Schnäppchen zu erwarten. Dafür gibt es sehr gutes, hausgebrautes Bier und eine große Auswahl an lokalen und internationalen Gerichten. Die Qualität des Essens fällt allerdings unterschiedlich aus: Die Rippchen waren etwas trocken, das Biergulasch dagegen saftig und lecker. Definitiv empfehlenswert, um in schöner Lage ein paar Biere zu trinken. Das Essen ist eher zweitrangig, aber keineswegs schlecht.
+A large brewery pub with outdoor seating right by Schwetzingen Palace. You wouldn't expect any bargains in such a privileged location. What you do get is very good home-brewed beer and a wide selection of local and international dishes. The quality of the food varies, though: the ribs were a little dry, while the beer goulash was juicy and tasty. Definitely worth a visit for a few beers in a lovely setting. Food is perhaps secondary here, but it's by no means bad.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
   <figure>
