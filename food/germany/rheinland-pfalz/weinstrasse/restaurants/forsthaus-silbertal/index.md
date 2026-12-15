@@ -11,7 +11,7 @@ subtitle: Wachenheim · Forest Restaurant
   <figcaption>Forsthaus Silbertal, Pfälzerwald</figcaption>
 </figure>
 
-Although Forsthaus Silbertal is right by the road, it still feels rather secluded, particularly as this part of the Palatinate Forest sees relatively few visitors. Unlike many other forest huts, it has more of a restaurant atmosphere, with pleasant décor and a lovely courtyard where you can sit outside in summer. The food is also a little more refined than you might expect from a typical forest inn in the Palatinate, and I enjoyed it very much. The liver dumplings in particular were excellent. As elsewhere in the Palatinate, prices are pleasantly low by German standards, and you get plenty for your money.
+Although Forsthaus Silbertal is right by the road, it feels rather remote, particularly as this part of the Palatinate Forest sees relatively few visitors. Unlike many other forest huts, it has more of a restaurant atmosphere, with pleasant décor and a lovely courtyard where you can sit outside in summer. The food is also a little more refined than you might expect from a typical forest inn in the Palatinate, and I enjoyed it very much. The liver dumplings in particular were excellent. As elsewhere in the Palatinate, prices are pleasantly low by German standards, and you get plenty for your money.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
   <figure>
