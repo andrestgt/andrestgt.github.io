@@ -1,17 +1,18 @@
 ---
 layout: default
 section: food
-city: hittisau
+city: vorarlberg
 category: restaurants
 slug: restaurants
-title: Restaurants in Hittisau
-subtitle: Restaurants in Hittisau
+title: Restaurants in Vorarlberg
+subtitle: Restaurants in Vorarlberg
+hero: /photos/background/vorarlbergrestohero.jpg
 ---
 
-# Restaurants in Hittisau
+# Restaurants in Vorarlberg
 
 ## ALPE HÖFLE (ALPENGASTHOF HÖFLE)
-Hittisau · Alpine Inn
+Vorarlberg · Alpine Inn
 Gorgeous alpine inn with an irresistible view from the terrace, less than half an hour on foot from the car park.
 → [Read the full review](./alpe-hoefle/)
 

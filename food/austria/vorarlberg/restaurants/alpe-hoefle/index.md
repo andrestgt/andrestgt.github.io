@@ -3,8 +3,13 @@ layout: default
 section: food
 review: true
 title: Alpe Höfle (Alpengasthof Höfle)
-subtitle: Hittisau · Alpine Inn
+subtitle: Vorarlberg · Alpine Inn
 ---
+
+<figure>
+  <img src="/photos/austria/vorarlberg/alpe-hoefle-1.jpg" alt="Alpe Höfle">
+  <figcaption>Alpe Höfle, Vorarlberg</figcaption>
+</figure>
 
 Traumhafter Alpengasthof mit unwiderstehlichem Ausblick von der Terrasse. Vom Parkplatz aus in weniger als einer halben Stunde zu Fuß erreichbar. Ist der Gasthof geschlossen, gibt es für Wanderer immerhin noch Proviant und Bier im Kühlschrank zur Selbstbedienung. Wenn geöffnet ist, sollte man sich aber unbedingt ein schönes Speckbrot mit frischer Buttermilch gönnen.
 

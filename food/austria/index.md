@@ -13,7 +13,7 @@ Food & drink in Austria.
 
 ## Destinations
 - [Kleinwalsertal](/food/austria/kleinwalsertal/)
-- [Hittisau](/food/austria/hittisau/)
 - [Linz](/food/austria/linz/)
 - [Salzburg](/food/austria/salzburg/)
 - [Wachau](/food/austria/wachau/)
+- [Vorarlberg](/food/austria/vorarlberg/)
