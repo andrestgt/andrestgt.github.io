@@ -11,7 +11,7 @@ subtitle: Stuttgart · Asian Fusion
   <figcaption>N14 Restaurant</figcaption>
 </figure>
 
-Ein asiatisches Fusion Restaurant mit schicker Lounge-Atmosphäre, das überwiegend ein jüngeres Publikum anzuziehen scheint. Die Speisekarte ist ziemlich wild zusammengestellt und reicht von thailändischen und vietnamesischen Gerichten bis hin zu Sushi. Normalerweise ist das nicht unbedingt ein gutes Zeichen, aber die Qualität der Speisen hat mich durchaus überzeugt. Sowohl die Pho Bo als auch die knusprige Ente waren durchaus sehr lecker. Die Preise sind für die Location ebenfalls angemessen.
+An Asian fusion restaurant with a stylish lounge atmosphere that seems to attract a predominantly younger crowd. The menu is a bit all over the place, ranging from Thai and Vietnamese dishes to sushi. That's not usually a particularly good sign, but I have to admit the food quality was convincing. Both the pho bo and the crispy duck were very tasty, and prices are reasonable for the location.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
   <figure>
@@ -28,13 +28,14 @@ Ein asiatisches Fusion Restaurant mit schicker Lounge-Atmosphäre, das überwieg
 
 | Category        | Score  |
 |-----------------|--------|
-| Food            | 7.5/10 |
+| Food            | 8/10 |
 | Service         | 7.5/10 |
-| Atmosphere      | 8.5/10 |
-| Overall         | 8/10 |
+| Value for Money | 7.5/10 |
+| Atmosphere      | 8/10 |
+| Overall         | 7.5/10 |
 
 ### Practical
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5080b2412c484c16)
 📍 Nadlerstraße 14, 70173 Stuttgart, Germany
-💰 **Price level:** €30–40
+💰 **Price level:** €40-60
