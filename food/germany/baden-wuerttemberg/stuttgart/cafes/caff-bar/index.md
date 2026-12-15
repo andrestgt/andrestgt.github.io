@@ -6,8 +6,18 @@ title: Caffè-Bar
 subtitle: Stuttgart · Espresso Bar
 ---
 
+<figure>
+  <img src="/photos/germany/stuttgart/caff-bar-1.jpg" alt="Caffè-Bar">
+  <figcaption>Caffè-Bar</figcaption>
+</figure>
+
 
 Cosy little espresso bar with a certain quaint charm, serving excellent flat whites at Stuttgart prices. If you can find space it is nicer to sit inside, there is an outside terrace but the location is not best. 
+
+<figure>
+  <img src="/photos/germany/stuttgart/caff-bar-2.jpg" alt="Caffè-Bar">
+  <figcaption>Caffè-Bar</figcaption>
+</figure>
 
 ## Ratings
 

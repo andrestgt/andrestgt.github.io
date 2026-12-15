@@ -18,6 +18,17 @@ Has been around forever and is still a fun boozer with relatively cheap drinks, 
   <figcaption>Wirtshaus Troll</figcaption>
 </figure>
 
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+  <figure>
+    <img src="/photos/germany/stuttgart/wirtshaus-troll-2.jpg" alt="Wirtshaus Troll">
+    <figcaption>Wirtshaus Troll</figcaption>
+  </figure>
+  <figure>
+    <img src="/photos/germany/stuttgart/wirtshaus-troll-3.jpg" alt="Wirtshaus Troll">
+    <figcaption>Wirtshaus Troll</figcaption>
+  </figure>
+</div>
+
 ## Ratings
 
 | Category        | Score  |

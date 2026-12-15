@@ -6,9 +6,25 @@ title: Er Vaquita
 subtitle: Stuttgart-West · Spanish
 ---
 
+<figure>
+  <img src="/photos/germany/stuttgart/er-vaquita-1.jpg" alt="Er Vaquita">
+  <figcaption>Er Vaquita</figcaption>
+</figure>
+
 Ein spanisches Restaurant mit dem Ambiente und der Einrichtung einer deutschen Eckkneipe und offensichtlich jeder Menge Stammkundschaft. Schön ist, dass man auch dann ganz ungezwungen an der Bar essen kann, wenn kein Tisch mehr frei ist. Weniger schön ist, dass weder Kartenzahlung möglich ist noch Hunde ins Lokal mitgebracht werden dürfen.
 
 Das Essen ist ordentlich. Die Nierchen und der Pulpo a la Gallega waren lecker. Die Chorizo fand ich etwas lasch und die Weinsauce etwas zu sauer. Insgesamt ein nettes Kneipenerlebnis mit akzeptabler spanischer Küche.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+  <figure>
+    <img src="/photos/germany/stuttgart/er-vaquita-2.jpg" alt="Er Vaquita">
+    <figcaption>Er Vaquita</figcaption>
+  </figure>
+  <figure>
+    <img src="/photos/germany/stuttgart/er-vaquita-3.jpg" alt="Er Vaquita">
+    <figcaption>Er Vaquita</figcaption>
+  </figure>
+</div>
 
 ## Ratings
 
