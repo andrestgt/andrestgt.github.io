@@ -11,9 +11,9 @@ subtitle: Stuttgart-West · Spanish
   <figcaption>Er Vaquita</figcaption>
 </figure>
 
-Ein spanisches Restaurant mit dem Ambiente und der Einrichtung einer deutschen Eckkneipe und offensichtlich jeder Menge Stammkundschaft. Schön ist, dass man auch dann ganz ungezwungen an der Bar essen kann, wenn kein Tisch mehr frei ist. Weniger schön ist, dass weder Kartenzahlung möglich ist noch Hunde ins Lokal mitgebracht werden dürfen.
+A Spanish restaurant with the atmosphere and décor of a traditional German corner pub, and apparently a large number of regular customers. The nice thing is that you can casually eat at the bar if all the tables are taken. Less appealing is the fact that they don't accept card payments and don't allow dogs inside.
 
-Das Essen ist ordentlich. Die Nierchen und der Pulpo a la Gallega waren lecker. Die Chorizo fand ich etwas lasch und die Weinsauce etwas zu sauer. Insgesamt ein nettes Kneipenerlebnis mit akzeptabler spanischer Küche.
+The food is decent. The kidneys and pulpo a la Gallega were tasty. I found the chorizo a little bland and the wine sauce a bit too sour. Overall, a nice pub experience with acceptable Spanish food.
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
   <figure>
@@ -30,13 +30,14 @@ Das Essen ist ordentlich. Die Nierchen und der Pulpo a la Gallega waren lecker. 
 
 | Category        | Score  |
 |-----------------|--------|
-| Food            | 7.5/10 |
-| Service         | 7.5/10 |
-| Atmosphere      | 8.5/10 |
-| Overall         | 8/10 |
+| Food            | 7/10 |
+| Service         | 7/10 |
+| Value for Money | 7/10 |
+| Atmosphere      | 8/10 |
+| Overall         | 7/10 |
 
 ### Practical
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xd902cb9b8567c173)
 📍 Vogelsangstraße 41, 70197 Stuttgart-West, Germany
-💰 **Price level:** €40–50
+💰 **Price level:** €40–60
