@@ -6,6 +6,7 @@ category: restaurants
 slug: kleinwalsertal restaurants
 title: Restaurants
 subtitle: Restaurants in Kleinwalsertal
+hero: /photos/background/kleinwalsertalrestohero.jpg
 ---
 
 # Restaurants in Kleinwalsertal
