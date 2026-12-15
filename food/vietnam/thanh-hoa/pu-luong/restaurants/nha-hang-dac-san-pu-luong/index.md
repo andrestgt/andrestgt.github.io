@@ -45,6 +45,6 @@ The food is absolutely fine. It’s nothing particularly outstanding, but that�
 
 ### Practical
 
-🗺️ **Google Maps:** https://www.google.com/maps/search/?api=1&query=Nha+hang+DAC+San+Pu+Luong+Ban+Don+Pu+Luong+Thanh+Hoa+Vietnam  
+🗺️ **Google Maps:** https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x367f58874384bd75  
 📍 Bản Đôn, Pù Luông, Thanh Hóa 40000, Vietnam  
 💰 **Price level:** ₫400–600k
