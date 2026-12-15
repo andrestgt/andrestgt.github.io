@@ -6,6 +6,7 @@ category: restaurants
 slug: ottweiler restaurants
 title: Restaurants
 subtitle: Restaurants in Ottweiler
+hero: /photos/background/ottweilerrestohero.jpg
 ---
 
 # Restaurants in Ottweiler
