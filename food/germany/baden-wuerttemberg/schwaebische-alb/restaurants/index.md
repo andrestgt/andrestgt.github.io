@@ -12,12 +12,12 @@ subtitle: Restaurants in Schwäbische Alb
 
 ## BIO-GASTHOF FRIEDRICHSHÖHLE
 Hayingen · Swabian
-A beautifully situated excursion restaurant on the Swabian Alb with good Swabian food and excellent cakes, undermined somewhat by sharply rising prices and an unreliable cappuccino.
+A beautifully situated restaurant on the Swabian Alb with good Swabian food and excellent cakes, undermined somewhat by sharply rising prices and an unreliable cappuccino.
 → [Read the full review](./bio-gasthof-friedrichshoehle/)
 
 ## BOOTSHAUS AN DER LAUTER
 Münsingen-Bichishausen · Beer Garden
-Shady beer garden right on the Lauter with a view of the castle ruin, proper table service, Bergbrauerei beer and homemade cakes.
+Shady beer garden right by the river with a view of the castle ruin, table service, good beer and homemade cakes.
 → [Read the full review](./bootshaus-an-der-lauter/)
 
 ## BRAUEREI GASTHOF LAMM SPEIDEL'S BRAUMANUFAKTUR
@@ -27,7 +27,7 @@ What a pleasant surprise to find such a large and, above all, modern brewery inn
 
 ## LANDGASTHOF HIRSCH - FAILENSCHMID GMBH
 St. Johann-Gächingen · Swabian, Gasthof
-Delightfully old-fashioned village inn with its own butcher’s shop, famous for its Büffel dishes and seriously meaty Maultaschen.
+Delightfully old-fashioned village inn with its own butcher’s shop, famous for its buffalo dishes.
 → [Read the full review](./landgasthof-hirsch-failenschmid/)
 
 ## ZWIEFALTER KLOSTERBRÄU BRAUHAUS WIRTSHAUS
