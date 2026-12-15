@@ -11,6 +11,11 @@ subtitle: Cafés in Stuttgart
 # Cafés in Stuttgart
 
 
+## CAFÉ HEGEL KÖNIGSTRASSE
+Stuttgart · Café
+Milk coffee costs over €5, but you get a first-class spot for people-watching, a dignified interior, friendly table service and good coffee.
+→ [Read the full review](./cafe-hegel-koenigstrasse/)
+
 ## CAFÉ LESBAR
 Stuttgart City Library · Café
 Modern café on the top floor of the impressive city library. From some tables you have a f...

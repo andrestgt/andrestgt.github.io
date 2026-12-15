@@ -1,0 +1,24 @@
+---
+layout: default
+section: food
+review: true
+title: Forsthaus Silbertal
+subtitle: Wachenheim · Forest Restaurant
+---
+
+Das Forsthaus Silbertal liegt zwar direkt an der Straße, fühlt sich aber dennoch ziemlich abgelegen an, zumal dieser Teil des Pfälzerwaldes nur wenig besucht wird. Im Gegensatz zu vielen anderen Hütten erwartet einen hier eher Restaurant-Ambiente, mit einer netten Einrichtung und einem schönen Innenhof, in dem man im Sommer wunderbar sitzen kann. Auch die Küche ist etwas feiner, als man es von einer typischen Waldhütte in der Pfalz erwarten würde, und hat mir ausgesprochen gut geschmeckt. Besonders die Leberknödel waren vorzüglich. Wie überall in der Pfalz ist das Preisniveau auch hier für deutsche Verhältnisse angenehm niedrig, und man bekommt viel für sein Geld.
+
+## Ratings
+
+| Category        | Score  |
+|-----------------|--------|
+| Food            | 8.5/10 |
+| Service         | 8/10 |
+| Atmosphere      | 8.5/10 |
+| Overall         | 8.5/10 |
+
+### Practical
+
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=K16+-+Silbertal,+67157+Wachenheim+an+der+Weinstraße,+Germany)
+📍 K16 - Silbertal, 67157 Wachenheim an der Weinstraße, Germany
+💰 **Price level:** €10–20
