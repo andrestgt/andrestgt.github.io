@@ -30,7 +30,7 @@ A pleasant countryside inn in the Pfälzerwald, though complicated to reach by c
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Weinbiet+2+67433+Neustadt+an+der+Weinstraße+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x45115f682cdbcbb3)
 📍 Weinbiet 2, 67433 Neustadt an der Weinstraße, Germany
 💰 **Price level:** €30-40
 

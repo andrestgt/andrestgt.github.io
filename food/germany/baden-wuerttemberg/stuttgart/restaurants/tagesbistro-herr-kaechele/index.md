@@ -29,6 +29,6 @@ Even a Swabian would struggle to complain about that..
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Gerokstraße+12+70188+Stuttgart+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xb5afc447978501e0)
 📍 Gerokstraße 12, 70188 Stuttgart, Germany
 💰 **Price level:** €30-40
