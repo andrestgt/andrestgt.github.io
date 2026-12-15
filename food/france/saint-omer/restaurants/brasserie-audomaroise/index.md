@@ -31,6 +31,7 @@ By far the busiest restaurant we came across while wandering through Saint-Omer'
 | Food            | 7.5/10 |
 | Service         | 8/10 |
 | Atmosphere      | 8.5/10 |
+| Value           | 8/10 |
 | Overall         | 8/10 |
 
 ### Practical
