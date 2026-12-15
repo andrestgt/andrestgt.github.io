@@ -5,6 +5,7 @@ city: schwetzingen
 slug: schwetzingen
 title: Schwetzingen
 subtitle: Food & Drink in Schwetzingen
+hero: /photos/background/schwetzingenhero.jpg
 ---
 
 # Schwetzingen

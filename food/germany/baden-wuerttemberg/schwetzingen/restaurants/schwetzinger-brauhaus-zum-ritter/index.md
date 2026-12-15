@@ -6,7 +6,23 @@ title: Schwetzinger Brauhaus zum Ritter
 subtitle: Schwetzingen · Brewpub, German
 ---
 
+<figure>
+  <img src="/photos/germany/schwetzingen/schwetzinger-brauhaus-zum-ritter-1.jpg" alt="Schwetzinger Brauhaus zum Ritter">
+  <figcaption>Schwetzinger Brauhaus zum Ritter, Schwetzingen</figcaption>
+</figure>
+
 Großes Brauereilokal mit Außengastronomie direkt beim Schwetzinger Schloss. In solch privilegierter Lage sind natürlich keine Schnäppchen zu erwarten. Dafür gibt es sehr gutes, hausgebrautes Bier und eine große Auswahl an lokalen und internationalen Gerichten. Die Qualität des Essens fällt allerdings unterschiedlich aus: Die Rippchen waren etwas trocken, das Biergulasch dagegen saftig und lecker. Definitiv empfehlenswert, um in schöner Lage ein paar Biere zu trinken. Das Essen ist eher zweitrangig, aber keineswegs schlecht.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+  <figure>
+    <img src="/photos/germany/schwetzingen/schwetzinger-brauhaus-zum-ritter-2.jpg" alt="Schwetzinger Brauhaus zum Ritter">
+    <figcaption>Schwetzinger Brauhaus zum Ritter</figcaption>
+  </figure>
+  <figure>
+    <img src="/photos/germany/schwetzingen/schwetzinger-brauhaus-zum-ritter-3.jpg" alt="Schwetzinger Brauhaus zum Ritter">
+    <figcaption>Schwetzinger Brauhaus zum Ritter</figcaption>
+  </figure>
+</div>
 
 ## Ratings
 

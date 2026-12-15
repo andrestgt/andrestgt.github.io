@@ -6,6 +6,7 @@ category: restaurants
 slug: schwetzingen restaurants
 title: Restaurants
 subtitle: Restaurants in Schwetzingen
+hero: /photos/background/schwetzingenrestohero.jpg
 ---
 
 # Restaurants in Schwetzingen
