@@ -17,10 +17,16 @@ A nice touch is that you can put together your own platter from a selection of d
 
 Highly recommended for a small bite between meals, but also for a proper meal to share with friends.
 
-<figure>
-  <img src="/photos/germany/stuttgart/chen-chen-rice-noodle-kitchen-2.jpg" alt="Chen Chen Rice Noodle Kitchen">
-  <figcaption>Chen Chen Rice Noodle Kitchen</figcaption>
-</figure>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+  <figure>
+    <img src="/photos/germany/stuttgart/chen-chen-rice-noodle-kitchen-2.jpg" alt="Chen Chen Rice Noodle Kitchen">
+    <figcaption>Chen Chen Rice Noodle Kitchen</figcaption>
+  </figure>
+  <figure>
+    <img src="/photos/germany/stuttgart/chen-chen-rice-noodle-kitchen-3.jpg" alt="Chen Chen Rice Noodle Kitchen">
+    <figcaption>Chen Chen Rice Noodle Kitchen</figcaption>
+  </figure>
+</div>
 
 ## Ratings
 
