@@ -11,3 +11,4 @@ subtitle: Essen & Trinken in Saarbrücken
 
 - [Bars & pubs](/food/germany/saarland/saarbruecken/bars-pubs/)
 - [Cafés](/food/germany/saarland/saarbruecken/cafes/)
+- [Restaurants](/food/germany/saarland/saarbruecken/restaurants/)

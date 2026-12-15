@@ -31,6 +31,11 @@ Forsthaus Lindemannsruhe
 A rustic old forester's lodge with a large, shady beer garden in the middle of the woods...
 → [Read the full review](./forsthaus-lindemannsruhe/)
 
+## FORSTHAUS SILBERTAL
+Wachenheim · Forest Restaurant
+Right on the road yet pleasantly remote, more restaurant than forest hut, with a pretty courtyard. The cooking is finer than a typical Palatinate hut and the Leberknödel were excellent.
+→ [Read the full review](./forsthaus-silbertal/)
+
 ## GASTSTÄTTE MÜHLENGRUND
 Heuchelheim-Klingen · Rural Restaurant, Pfälzer
 Gaststätte Mühlengrund 

@@ -27,6 +27,7 @@ Countries covered
 ## Europe
 
 - [Austria](/food/austria/)
+- [Croatia](/food/croatia/)
 - [Germany](/food/germany/)
 - [France](/food/france/)
 - [Spain](/food/spain/)

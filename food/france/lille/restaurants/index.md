@@ -16,6 +16,11 @@ Lille · Brewpub
 A great find near the station with a good selection of craft beers and excellent frites. Very reasonable prices and a happy hour with some of the cheapest pints in Lille. Recommended.
 → [Read the full review](./3-brasseurs-lille/)
 
+## LE PETIT BOUILLON ALCIDE
+Lille · Bouillon, French
+A textbook traditional bouillon right in the centre of Lille's old town. Exceptionally good for very little money, with old-school charm that is becoming increasingly rare. No reservations, so come before 7 pm or after 2 pm to dodge the queues.
+→ [Read the full review](./le-petit-bouillon-alcide/)
+
 ## LE SOUK
 Lille · Moroccan Restaurant
 Nice Moroccan-themed décor and good, authentic food with large portions. The tajines and couscous are excellent, and the Moroccan wines a nice addition.
