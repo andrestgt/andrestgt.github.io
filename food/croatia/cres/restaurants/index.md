@@ -6,6 +6,7 @@ category: restaurants
 slug: restaurants
 title: Restaurants in Cres
 subtitle: Restaurants in Cres
+hero: /photos/background/cresrestohero.jpg
 ---
 
 # Restaurants in Cres
