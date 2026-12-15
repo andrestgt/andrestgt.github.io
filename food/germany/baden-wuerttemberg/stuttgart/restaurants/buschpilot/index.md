@@ -33,6 +33,6 @@ Still, the hearty Swabian food is good and you can never go wrong with a nice He
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Karl-Schurz-Straße+28c+70190+Stuttgart+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xd473d484348d546c)
 📍 Karl-Schurz-Straße 28c, 70190 Stuttgart, Germany
 💰 **Price level:** €30-40
