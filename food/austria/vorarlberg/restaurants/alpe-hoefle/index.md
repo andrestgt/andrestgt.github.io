@@ -11,7 +11,7 @@ subtitle: Vorarlberg · Alpine Inn
   <figcaption>Alpe Höfle, Vorarlberg</figcaption>
 </figure>
 
-Traumhafter Alpengasthof mit unwiderstehlichem Ausblick von der Terrasse. Vom Parkplatz aus in weniger als einer halben Stunde zu Fuß erreichbar. Ist der Gasthof geschlossen, gibt es für Wanderer immerhin noch Proviant und Bier im Kühlschrank zur Selbstbedienung. Wenn geöffnet ist, sollte man sich aber unbedingt ein schönes Speckbrot mit frischer Buttermilch gönnen.
+A wonderful Alpine inn with irresistible views from the terrace, less than half an hour's walk from the car park. If the inn is closed, hikers can still help themselves to provisions and beer from a fridge. But when it's open, it's well worth stopping for a hearty slice of bread topped with bacon and a glass of fresh buttermilk.
 
 ## Ratings
 
