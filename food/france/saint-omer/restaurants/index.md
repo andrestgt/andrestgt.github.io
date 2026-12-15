@@ -6,6 +6,7 @@ category: restaurants
 slug: restaurants
 title: Restaurants in Saint-Omer
 subtitle: Restaurants in Saint-Omer
+hero: /photos/background/saintomerrestohero.jpg
 ---
 
 # Restaurants in Saint-Omer
