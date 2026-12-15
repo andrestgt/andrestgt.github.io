@@ -6,7 +6,23 @@ title: CAFE ESPECIAL Saarbrücken
 subtitle: Saarbrücken · Tex-Mex
 ---
 
+<figure>
+  <img src="/photos/germany/saarland/saarbruecken/cafe-especial-saarbruecken-1.jpg" alt="CAFE ESPECIAL Saarbrücken">
+  <figcaption>CAFE ESPECIAL Saarbrücken</figcaption>
+</figure>
+
 CAFE ESPECIAL ist ein mehr oder weniger generischer Tex-Mex-Schuppen, der allerdings einige Vorzüge bietet. Dazu gehören die exzellente Lage direkt am St. Johanner Markt, eine schöne Außengastronomie, guter Service und ausgesprochen üppige Portionen. Auf der Speisekarte stehen die üblichen Verdächtigen wie Enchiladas, Fajitas und Chicken Wings, alles in ganz ordentlicher Qualität. Dazu gibt es eine große Auswahl an Cocktails und Bieren. Keine schlechte Option also, wenn man in der Saarbrücker Innenstadt schön draußen sitzen, etwas essen und trinken möchte.
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+  <figure>
+    <img src="/photos/germany/saarland/saarbruecken/cafe-especial-saarbruecken-2.jpg" alt="CAFE ESPECIAL Saarbrücken">
+    <figcaption>CAFE ESPECIAL Saarbrücken</figcaption>
+  </figure>
+  <figure>
+    <img src="/photos/germany/saarland/saarbruecken/cafe-especial-saarbruecken-3.jpg" alt="CAFE ESPECIAL Saarbrücken">
+    <figcaption>CAFE ESPECIAL Saarbrücken</figcaption>
+  </figure>
+</div>
 
 ## Ratings
 
