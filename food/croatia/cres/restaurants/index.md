@@ -13,7 +13,7 @@ hero: /photos/background/cresrestohero.jpg
 
 ## PIZZERIA PALADA
 Cres · Pizzeria
-Busy old-town pizzeria with a nice view and a breeze. Pretty much perfect pizza, very good service and ice-cold beer, though the prices are on the high side.
+Busy old-town pizzeria with a nice view right by the sea.
 → [Read the full review](./pizzeria-palada/)
 
 ---
