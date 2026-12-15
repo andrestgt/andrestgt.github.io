@@ -4,6 +4,7 @@ section: food
 country: croatia
 title: Croatia
 subtitle: Food & drink in Croatia
+hero: /photos/background/croatiahero.jpg
 ---
 
 # Croatia
