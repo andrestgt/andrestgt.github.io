@@ -11,9 +11,8 @@ subtitle: Münsingen-Bichishausen · Beer Garden
   <figcaption>Bootshaus an der Lauter, Münsingen-Bichishausen</figcaption>
 </figure>
 
-Sehr schöner Biergarten direkt an der Lauter mit Blick auf die Burgruine. Gerade im Sommer ist der schattige Platz unter den Bäumen wunderbar zum Sitzen. Erfreulicherweise gibt es hier auch tatsächlich Bedienung und nicht nur Selbstbedienung, was bei Biergärten inzwischen eher die Ausnahme ist.
-
-Dazu gibt es feines Bier von der Bergbrauerei und leckere selbstgemachte Kuchen. Im wunderschönen Lautertal ist der Biergarten unbedingt einen Besuch wert. Bei viel Betrieb kann der Service allerdings gelegentlich etwas überfordert wirken.
+A lovely beer garden right on the Lauter with views of the castle ruins. In summer, the shady setting makes it a particularly pleasant place to sit. Unlike many beer gardens these days, there is actually table service here rather than self-service.
+The beer from Berg Brewery is excellent, and the homemade cakes are delicious. Definitely worth a visit when exploring the beautiful Lauter Valley, although the service can occasionally seem a little overwhelmed when the place is very busy.
 
 ## Ratings
 
