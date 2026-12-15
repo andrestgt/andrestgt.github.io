@@ -30,6 +30,6 @@ One of the best and most reasonably priced wine taverns in Stuttgart. In summer 
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Rosenstraße+32+70182+Stuttgart+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xf012dc6163cdce79)
 📍 Rosenstraße 32, 70182 Stuttgart, Germany
 💰 **Price level:** €20–30

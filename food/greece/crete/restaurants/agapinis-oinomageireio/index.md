@@ -35,6 +35,6 @@ Tiny working-class eatery inside the market serving wonderfully traditional Cret
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Agoras+Market+Chania+731+00+Greece)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xee290e23efde0185)
 📍 Δημοτική Αγορά Χανίων, Pl. Agoras, Chania 731 00, Greece
 💰 **Price level:** €20–30
