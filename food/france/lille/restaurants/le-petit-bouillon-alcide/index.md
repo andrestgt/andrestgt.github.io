@@ -51,3 +51,4 @@ This is obviously not Michelin-starred cooking, but at these prices it's pretty 
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xfa162db1751e50f5)
 📍 5 Rue des Débris Saint-Etienne, 59800 Lille, France
+💰 **Price level:** €20-30
