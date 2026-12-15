@@ -11,9 +11,9 @@ subtitle: Ottweiler · Thai
   <figcaption>Bangkok Thai Restaurant, Ottweiler</figcaption>
 </figure>
 
-Ich war kurz nach der Neueröffnung an meinem Geburtstag hier und habe mich sehr über dieses neue thailändische Lokal in der Ottweiler Altstadt gefreut. Das Restaurant ist nett eingerichtet, und die thailändische Familie, die es betreibt, ist ausgesprochen freundlich. Auch die Speisekarte ist für ein Thai-Restaurant in der deutschen Provinz überraschend interessant. Statt der üblichen generischen Asia-Küche, wie man sie andernorts häufig findet, gibt es hier unter anderem eine richtige Tom-Yum-Suppe, serviert im Hotpot statt in einer kleinen Schüssel, leckere Vorspeisenteller und natürlich auch Klassiker wie grünes Curry, das ebenfalls sehr schmackhaft war.
+I visited shortly after this much-welcomed Thai restaurant opened, on my birthday, and was pleased to find a place like this in Ottweiler's old town. The restaurant is nicely decorated, and the Thai family who run it are exceptionally friendly. The menu is also surprisingly interesting for a Thai restaurant in a small German town. Rather than the usual generic Asian fare you often find elsewhere, there are dishes such as a proper tom yum soup, served in a hot pot rather than a small bowl, tasty appetiser platters and, of course, classics like green curry, which was very good too.
 
-Persönlich waren mir alle Gerichte etwas zu süß, aber das entspricht nun einmal dem typischen Bangkok-Stil. Das spricht also eher für die Authentizität der Küche, als dass man es dem Restaurant ankreiden könnte. Die Preise sind angesichts des Ambientes und der Qualität des Essens durchaus angemessen. Ich komme jederzeit gerne wieder.
+Personally, I found all the dishes a little too sweet, but that's typical of the Bangkok style of cooking. In fact, it's more a sign of authenticity than something to hold against the restaurant. Prices are reasonable for the setting and the quality of the food. I'd happily come back any time.
 
 <figure>
   <img src="/photos/germany/saarland/ottweiler/bangkok-thai-restaurant-2.jpg" alt="Bangkok Thai Restaurant">
@@ -24,13 +24,14 @@ Persönlich waren mir alle Gerichte etwas zu süß, aber das entspricht nun einm
 
 | Category        | Score  |
 |-----------------|--------|
-| Food            | 8.5/10 |
-| Service         | 8/10 |
-| Atmosphere      | 8.5/10 |
-| Overall         | 8.5/10 |
+| Food            | 7.5/10 |
+| Service         | 8.5/10 |
+| Value           | 8/10 |
+| Atmosphere      | 8/10 |
+| Overall         | 8/10 |
 
 ### Practical
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x76b11a160ab0cbc0)
 📍 Pauluseck 9, 66564 Ottweiler, Germany
-💰 **Price level:** €30–40
+💰 **Price level:** €40-50
