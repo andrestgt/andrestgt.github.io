@@ -11,7 +11,7 @@ subtitle: Stuttgart · Café
   <figcaption>Café Hegel Königstraße</figcaption>
 </figure>
 
-Der Milchkaffee kostet hier zwar über 5 €, dafür bekommt man eine erstklassige Lage zum People-Watching, eine gediegene Einrichtung, freundlichen Service am Tisch und guten Kaffee. Den Cappuccino fand ich etwas milchig, der Flat White war dafür sehr gut.
+Milk-based coffee drinks cost over €5 here, but in return you get a prime spot for people-watching, tasteful décor, friendly table service and good coffee. I found the cappuccino a little too milky, but the flat white was very good.
 
 <figure>
   <img src="/photos/germany/stuttgart/cafe-hegel-koenigstrasse-2.jpg" alt="Café Hegel Königstraße">
@@ -22,9 +22,14 @@ Der Milchkaffee kostet hier zwar über 5 €, dafür bekommt man eine erstklassi
 
 | Category        | Score  |
 |-----------------|--------|
-| Overall         | 8/10 |
+| Coffees         | 8/10 |
+| Value for Money | 6/10 |
+| Atmosphere      | 8/10 |
+| Service         | 8/10 |
+| Overall         | 7/10 |
 
 ### Practical
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x2c017e49f93c2412)
 📍 KönigStr. 7, 70173 Stuttgart, Germany
+Price Level : expensive
