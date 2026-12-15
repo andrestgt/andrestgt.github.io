@@ -13,7 +13,8 @@ hero: /photos/background/ottweilerrestohero.jpg
 
 ## BANGKOK THAI RESTAURANT
 Ottweiler · Thai
-New Thai restaurant in Ottweiler’s old town, run by a friendly Thai family, with a surprisingly interesting menu including a proper Tom Yum served in a hotpot.
+
+Real Thai restaurant run by a friendly Thai family, with a surprisingly interesting menu including a proper Tom Yum served in a hotpot.
 → [Read the full review](./bangkok-thai-restaurant/)
 **Price level note:**  
 Price levels refer to the approximate cost for **two people** ordering an average meal **without alcoholic drinks**.
