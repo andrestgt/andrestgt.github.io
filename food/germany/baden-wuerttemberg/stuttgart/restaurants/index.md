@@ -57,7 +57,7 @@ A bit pricier than average, a yufka costs just under €10, but in return you ge
 
 ## ER VAQUITA
 Stuttgart-West · Spanish
-Spanish restaurant with the ambience of a German corner pub and plenty of regulars. You can eat at the bar when every table is taken; no card payment and no dogs.
+Spanish restaurant with the ambience of a German corner pub and plenty of regulars...
 → [Read the full review](./er-vaquita/)
 
 ## FOUR BROTHERS BURGER
@@ -97,7 +97,7 @@ Fantastic location on one of Germany's most beautiful squares. Quick and friendl
 
 ## N14 RESTAURANT
 Stuttgart · Asian Fusion
-Asian fusion restaurant with a smart lounge atmosphere and a fairly wild menu running from Thai and Vietnamese dishes to sushi. The pho bo and the crispy duck were genuinely tasty.
+Asian fusion restaurant with a smart lounge atmosphere and a fairly wild menu running from Thai and Vietnamese dishes to sushi...
 → [Read the full review](./n14-restaurant/)
 
 ## RESTAURANT ASIA WORLD
