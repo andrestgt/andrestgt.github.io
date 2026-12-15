@@ -20,5 +20,5 @@ Dazu gibt es feines Bier von der Bergbrauerei und leckere selbstgemachte Kuchen.
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Fürstenbergstraße+2,+72525+Münsingen-Bichishausen,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xecfec9701f761590)
 📍 Fürstenbergstraße 2, 72525 Münsingen-Bichishausen, Germany

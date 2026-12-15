@@ -19,6 +19,6 @@ Ein asiatisches Fusion Restaurant mit schicker Lounge-Atmosphäre, das überwieg
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Nadlerstraße+14,+70173+Stuttgart,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x5080b2412c484c16)
 📍 Nadlerstraße 14, 70173 Stuttgart, Germany
 💰 **Price level:** €30–40

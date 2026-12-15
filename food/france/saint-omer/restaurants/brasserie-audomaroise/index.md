@@ -19,6 +19,6 @@ By far the busiest restaurant we came across while wandering through Saint-Omer'
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=6+Rue+Louis+Martel,+62500+Saint-Omer,+France)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x6b04d8b05c7df97e)
 📍 6 Rue Louis Martel, 62500 Saint-Omer, France
 💰 **Price level:** €20–30 · Lunch

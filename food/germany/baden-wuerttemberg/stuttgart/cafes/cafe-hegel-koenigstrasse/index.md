@@ -16,5 +16,5 @@ Der Milchkaffee kostet hier zwar über 5 €, dafür bekommt man eine erstklassi
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=KönigStr.+7,+70173+Stuttgart,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x2c017e49f93c2412)
 📍 KönigStr. 7, 70173 Stuttgart, Germany

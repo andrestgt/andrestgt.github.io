@@ -19,6 +19,6 @@ Sehr beliebter, angenehm altmodischer Dorfgasthof mit einer regional bekannten M
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Parkstraße+2,+72813+St.+Johann-Gächingen,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xb230772af1e04c72)
 📍 Parkstraße 2, 72813 St. Johann-Gächingen, Germany
 💰 **Price level:** €20–30 · Dinner

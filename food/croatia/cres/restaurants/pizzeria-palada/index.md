@@ -19,6 +19,6 @@ Wandering through the busy old town on a Friday night with the sole objective of
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Palada+ul.,+51557,+Cres,+Croatia)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x92b3fb18a09dbf3c)
 📍 Palada ul., 51557, Cres, Croatia
 💰 **Price level:** €20–25 · Dinner

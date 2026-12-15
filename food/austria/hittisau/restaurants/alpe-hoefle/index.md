@@ -16,5 +16,5 @@ Traumhafter Alpengasthof mit unwiderstehlichem Ausblick von der Terrasse. Vom Pa
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Lecknertal+173,+6952+Hittisau,+Austria)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xd0df01292516eb31)
 📍 Lecknertal 173, 6952 Hittisau, Austria

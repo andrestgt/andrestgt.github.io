@@ -21,6 +21,6 @@ Das Essen ist ordentlich. Die Nierchen und der Pulpo a la Gallega waren lecker. 
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Vogelsangstraße+41,+70197+Stuttgart-West,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xd902cb9b8567c173)
 📍 Vogelsangstraße 41, 70197 Stuttgart-West, Germany
 💰 **Price level:** €40–50

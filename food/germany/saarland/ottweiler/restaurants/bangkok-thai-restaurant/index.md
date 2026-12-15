@@ -21,6 +21,6 @@ Persönlich waren mir alle Gerichte etwas zu süß, aber das entspricht nun einm
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Pauluseck+9,+66564+Ottweiler,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x76b11a160ab0cbc0)
 📍 Pauluseck 9, 66564 Ottweiler, Germany
 💰 **Price level:** €30–40

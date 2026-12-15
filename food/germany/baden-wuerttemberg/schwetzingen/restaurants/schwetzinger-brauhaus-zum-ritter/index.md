@@ -19,6 +19,6 @@ Großes Brauereilokal mit Außengastronomie direkt beim Schwetzinger Schloss. In
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Schloßpl.+1,+68723+Schwetzingen,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x495802ac3c045c68)
 📍 Schloßpl. 1, 68723 Schwetzingen, Germany
 💰 **Price level:** €20–30 · Lunch

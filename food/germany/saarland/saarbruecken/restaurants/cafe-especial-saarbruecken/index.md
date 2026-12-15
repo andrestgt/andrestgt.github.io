@@ -19,5 +19,5 @@ CAFE ESPECIAL ist ein mehr oder weniger generischer Tex-Mex-Schuppen, der allerd
 
 ### Practical
 
-🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Kronenstraße+1,+66111+Saarbrücken,+Germany)
+🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x27a61a0c7e539a4)
 📍 Kronenstraße 1, 66111 Saarbrücken, Germany
