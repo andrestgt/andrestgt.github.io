@@ -21,6 +21,10 @@ Munich · Beer Hall, Bavarian
 Very nice traditional place, inside and outside. Beer is quite expensive but excellent, es...
 → [Read the full review](./augustiner-stammhaus/)
 
+## BIERGARTEN AM CHINESISCHEN TURM
+English Garden · Beer Garden
+A bit expensive maybe for beers, it's 8,40€ for 1 litre, but the atmosphere and surroundings are great
+→ [Read the full review](./biergarten-am-chinesischen-turm/)
 
 ## BRÄUSTÜBERL
 Planegg · Brewery Taproom, Bavarian
