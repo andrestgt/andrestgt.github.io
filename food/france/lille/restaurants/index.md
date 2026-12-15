@@ -18,7 +18,7 @@ A great find near the station with a good selection of craft beers and excellent
 
 ## LE PETIT BOUILLON ALCIDE
 Lille · Bouillon, French
-A textbook traditional bouillon right in the centre of Lille's old town. Exceptionally good for very little money, with old-school charm that is becoming increasingly rare. No reservations, so come before 7 pm or after 2 pm to dodge the queues.
+A traditional bouillon right in the centre of Lille's old town offering the best value around.
 → [Read the full review](./le-petit-bouillon-alcide/)
 
 ## LE SOUK
