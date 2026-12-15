@@ -38,4 +38,4 @@ Although Forsthaus Silbertal is right by the road, it still feels rather seclude
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xf6a68ed13f7ce561)
 📍 K16 - Silbertal, 67157 Wachenheim an der Weinstraße, Germany
-💰 **Price level:** €10–20
+💰 **Price level:** €30
