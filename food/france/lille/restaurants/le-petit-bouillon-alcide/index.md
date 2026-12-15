@@ -43,8 +43,9 @@ This is obviously not Michelin-starred cooking, but at these prices it's pretty 
 | Category        | Score  |
 |-----------------|--------|
 | Food            | 7.5/10 |
-| Service         | 8.5/10 |
+| Service         | 8/10 |
 | Atmosphere      | 9/10 |
+| Value           | 9.5/10 |
 | Overall         | 8.5/10 |
 
 ### Practical
