@@ -13,7 +13,7 @@ hero: /photos/background/saintomerrestohero.jpg
 
 ## BRASSERIE AUDOMAROISE
 Saint-Omer · Brasserie, French
-Quirky old brasserie in the heart of Saint-Omer with distinctive décor, northern French specialities and a few tables outside. Tasty, inexpensive, and the busiest place in town.
+Quirky old brasserie in the heart of Saint-Omer 
 → [Read the full review](./brasserie-audomaroise/)
 
 ---
