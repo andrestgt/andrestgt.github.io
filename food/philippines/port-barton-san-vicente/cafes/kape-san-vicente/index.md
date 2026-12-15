@@ -27,4 +27,4 @@ Great to find something resembling a modern coffee shop with an espresso machine
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x4d63e60df818207d)
 ☕ **Type:** Café
-💰 **Price level:**, inexpensive
+💰 **Price level:** inexpensive
