@@ -13,7 +13,7 @@ hero: /photos/background/vorarlbergrestohero.jpg
 
 ## ALPE HÖFLE (ALPENGASTHOF HÖFLE)
 Vorarlberg · Alpine Inn
-Gorgeous alpine inn with an irresistible view from the terrace, less than half an hour on foot from the car park.
+Gorgeous alpine inn with wonderful views
 → [Read the full review](./alpe-hoefle/)
 
 ---
