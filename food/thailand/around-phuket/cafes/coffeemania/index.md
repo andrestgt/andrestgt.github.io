@@ -33,5 +33,5 @@ COFFEEMANIA is a welcoming neighbourhood café in Patong that offers quality at 
 
 ☕ **Type:** Café & Bakery
 
-💰 **Price level:** Moderate
+💰 **Price level:** moderate
 

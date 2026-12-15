@@ -26,4 +26,4 @@ This rustic beach bar is the cheapest spot with a prime seaside location in El N
 
 🗺️ **Google Maps:** [Open in Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xa5540d4b1fb670b7)
 🍺 **Type:** Bar
-💰 **Price level:**, moderate
+💰 **Price level:** moderate
