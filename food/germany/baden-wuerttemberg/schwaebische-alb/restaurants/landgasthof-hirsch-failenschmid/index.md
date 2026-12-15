@@ -6,7 +6,17 @@ title: Landgasthof Hirsch - Failenschmid GmbH
 subtitle: St. Johann-Gächingen · Swabian, Gasthof
 ---
 
+<figure>
+  <img src="/photos/germany/schwaebische-alb/landgasthof-hirsch-failenschmid-1.jpg" alt="Landgasthof Hirsch">
+  <figcaption>Landgasthof Hirsch, St. Johann-Gächingen</figcaption>
+</figure>
+
 Sehr beliebter, angenehm altmodischer Dorfgasthof mit einer regional bekannten Metzgerei, in dem man ausgezeichnet deftige schwäbisch essen kann. Berühmt ist das Haus vor allem für seine Büffelgerichte. Dazu gibt es feinen Kartoffelsalat und die fleischigsten Maultaschen, die ich je gegessen habe. Serviert wird Bier von der Zwiefalter Klosterbrauerei. Sehr empfehlenswert und auch preislich völlig in Ordnung.
+
+<figure>
+  <img src="/photos/germany/schwaebische-alb/landgasthof-hirsch-failenschmid-2.jpg" alt="Landgasthof Hirsch">
+  <figcaption>Landgasthof Hirsch</figcaption>
+</figure>
 
 ## Ratings
 
