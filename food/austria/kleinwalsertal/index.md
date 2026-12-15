@@ -5,6 +5,7 @@ city: kleinwalsertal
 slug: kleinwalsertal
 title: Kleinwalsertal
 subtitle: Food & drink in Kleinwalsertal
+hero: /photos/background/kleinwalsertalhero.jpg
 ---
 
 # Kleinwalsertal
