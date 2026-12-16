@@ -248,6 +248,13 @@ Well-prepared cappuccino and very good Thai bistro food...
 
 ---
 
+## Tomimaki
+*Chang Phueak · Japanese, Sushi*
+A rare disappointment, with sloppily assembled sushi rolls, an overly sweet brown sauce and a fishbone...
+→ [Read the full review](/food/thailand/chiang-mai/restaurants/tomimaki/)
+
+---
+
 ## Wine Connection Central Festival
 *Fa Ham · Wine Bar, Deli*
 The most affordable place for wine and deli food in Thailand...
