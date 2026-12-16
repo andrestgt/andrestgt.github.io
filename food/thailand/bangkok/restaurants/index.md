@@ -189,6 +189,13 @@ Average by Bangkok standards but good value for Ratchadamri; try the duck larb..
 
 ---
 
+## Shinkanzen Sushi @ Samyan Mitrtown
+*Pathum Wan · Japanese, Sushi*
+Not the best sushi in town, but a convenient, inexpensive stop for a quick nigiri fix...
+→ [Read the full review](/food/thailand/bangkok/restaurants/shinkanzen-sushi-samyan-mitrtown/)
+
+---
+
 ## Shoshana
 *Phra Nakhon · Middle Eastern*
 Big plates of tasty Middle Eastern comfort food at a fair price...
